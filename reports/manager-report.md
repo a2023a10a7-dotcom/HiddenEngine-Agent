@@ -1,6 +1,6 @@
 # The Hidden Engine — Editorial Manager
 
-Generated: 2026-11-29T10:45:37.816Z
+Generated: 2026-11-29T11:13:57.635Z
 Articles assessed: 50
 Recommendations: 0
 
