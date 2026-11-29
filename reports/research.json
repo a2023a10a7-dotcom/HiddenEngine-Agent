@@ -1,7 +1,7 @@
 {
   "project": "The Hidden Engine",
-  "generatedAt": "2026-11-22T10:37:51.032Z",
-  "date": "2026-11-22",
+  "generatedAt": "2026-11-29T10:45:22.870Z",
+  "date": "2026-11-29",
   "configuration": {
     "maxArticles": 50,
     "topOpportunities": 10,
@@ -44,207 +44,140 @@
   ],
   "totalArticles": 50,
   "topOpportunities": [
-    "Can Anthropic afford to put safety first?",
-    "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
-    "The Xiaomi 18 Pro proves two screens aren’t better than one",
-    "The Download: AI learns to smell and hydropower struggles",
-    "Anthropic becomes one of world's most valuable public companies in stock market debut",
-    "The Download: a living liver, a billion-dollar battery deal, and AI hype",
-    "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-    "Anthropic raises $81bn in record-breaking stock market debut",
-    "Rocket Report: A weekend of ups and downs; Stoke celebrates engine milestone",
-    "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers"
+    "You can get a Pixel 11 Pro for what flagship phones used to cost",
+    "Our 2027 Innovators Under 35 competition is now open",
+    "Nvidia hits pause on chip shipments to Southeast Asia",
+    "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+    "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+    "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "Google search alternative Kagi launches Gmail rival",
+    "US attorney general dodges questions about Nvidia investigation",
+    "Ford unveils the GT41 as it hopes to win Le Mans again",
+    "How gamers are using AI and leaked files to clone Grand Theft Auto 6"
   ],
   "articles": [
     {
       "source": "The Verge",
-      "title": "Can Anthropic afford to put safety first?",
-      "link": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-      "date": "2026-11-21T15:00:00.000Z",
-      "summary": "Today, I’m talking with Hayden Field, The Verge’s senior AI reporter, about the Anthropic IPO for the third and final episode in our series about AI in real life. The AI lab behind Claude went public on the Nasdaq last Thursday. The numbers are gigantic, but not really that important for this conversation, except to say that Anthropic has become one of the most valuable companies on the planet. The real story is what happens now — and whether Anthropic can continue to thread the needle of caring about and investing in AI safety while also being a public company beholden to shareholders. Oh, and it also continuously growing the amount of money it makes so it can keep paying its ever-increasing compute bills, which total roughly $900 billion over the coming years. All of these ideas sit in a fascinating tension with one another, and so Hayden and I really tried to break down how we think this might play out as Anthropic navigates the pressures of the public markets. You’ll hear us talk about the company’s unique corporate governance structure, something that is especially relevant in the wake of the ongoing Jensen Huang saga. We also get into why OpenAI seems happy to have let Anthro",
-      "category": "AI & Technology",
-      "matchedCategories": [
-        "AI & Technology",
-        "Business Stories"
-      ],
-      "dateValid": true,
-      "score": 55,
-      "scoreBreakdown": {
-        "relevance": 15,
-        "interest": 8,
-        "technical": 4,
-        "storytelling": 4,
-        "freshness": 14,
-        "specificity": 10
-      },
-      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
-      "coverage": {
-        "status": "searched",
-        "reports": [],
-        "publisherCount": 0,
-        "publishers": [],
-        "note": "Distinct publisher identifiers found; independence and factual accuracy are not verified."
-      },
-      "recommendation": {
-        "priority": "Medium",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": [
-          "Few matching coverage results found. Search for additional reporting and primary sources."
-        ]
-      }
-    },
-    {
-      "source": "TechCrunch",
-      "title": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
-      "link": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
-      "date": "2026-11-20T00:43:50.000Z",
-      "summary": "At the upgraded $83/share IPO price, Anthropic's seven founders each pocketed $280 million, while the company nabbed nearly $105 billion.",
+      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+      "link": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+      "date": "2026-11-28T17:15:00.000Z",
+      "summary": "The Pixel 11 Pro can now be had starting at $749, which is a far more approachable price. | Photo: David Imel / The Verge Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a phone that folds in half. But let’s turn back the clock for a moment to the heady days of, oh, 2021, when a Pro-level Pixel started at $899. The Pixel 11 Pro is a few months old at this point, not brand-new, which helps. And with the healthy Black Friday discount available from Amazon, Best Buy, and Google right now, the starting 256GB configuration drops from $1,099 to $749, its lowest price to date. With that kind of money, you can practically party like it’s 2019. The bigger 11 Pro XL is also receiving a decent discount at Amazon and Best Buy, and the Pixel 10A got a $100 price cut on Amazon (but nowhere else). If affordability is an absolute must, then the latter is the way to go. But if you can spring for the Pro models, you should — and then hold on tight to your phone while we ride out the rest of RAMageddon. Google Pixel 11 Pro Google wants to sel",
       "category": "Business Stories",
       "matchedCategories": [
-        "Business Stories",
-        "AI & Technology"
-      ],
-      "dateValid": true,
-      "score": 49,
-      "scoreBreakdown": {
-        "relevance": 15,
-        "interest": 10,
-        "technical": 2,
-        "storytelling": 4,
-        "freshness": 11,
-        "specificity": 7
-      },
-      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
-      "coverage": {
-        "status": "searched",
-        "reports": [
-          {
-            "title": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
-            "publisher": "TechCrunch",
-            "publisherUrl": "https://techcrunch.com",
-            "publisherDomain": "techcrunch.com",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOXd3b1R3Vi1EQjRMUkFjTVh6N2pjOXRlQmNWSnd6WmlwOFlpejdwNXk0V281cllGSEc3YU1CNjRjWUhOUUZKcTNEN01ualBpTlppRFpnZGt4NlhvYjV3Z2w2TGtUUmJrN0RJWU1vT2o2ZmFUbk83WHlzUDlCSWpzUkJmS2N3YU90UmYwR0xnRU0tT0J2RG9FNkN0NjJIYjRnOXc?oc=5",
-            "date": "2026-11-20T00:43:50.000Z",
-            "relevance": 1
-          },
-          {
-            "title": "All 7 Anthropic founders will each cash out about $250M in IPO",
-            "publisher": "Yahoo Finance",
-            "publisherUrl": "https://finance.yahoo.com",
-            "publisherDomain": "finance.yahoo.com",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeWRabGdiejE0cnR6SWhRczR3Y0F5dnhqTFdaNkk3aEJWQUJrWVItdlFrdjhIWHhuSmxYVXlOTzdwLXl5QWxIUTFneGVsV093ekxOaHF4NDVUMVdBcTlCeVdFVHp1d2RXVFE1aFRtRVJ4MUU1MGgyZzFvcklJRmlZdmF1Qk5tQzluUFVGdzhxS1pSSXJPTmRkRzZB?oc=5",
-            "date": "2026-11-10T08:00:00.000Z",
-            "relevance": 0.47
-          }
-        ],
-        "publisherCount": 2,
-        "publishers": [
-          "TechCrunch",
-          "Yahoo Finance"
-        ],
-        "note": "Distinct publisher identifiers found; independence and factual accuracy are not verified."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "Business and technology audience",
-        "format": "Company story / Documentary",
-        "warnings": []
-      }
-    },
-    {
-      "source": "The Verge",
-      "title": "The Xiaomi 18 Pro proves two screens aren’t better than one",
-      "link": "https://www.theverge.com/tech/1038562/xiaomi-18-pro-max-review",
-      "date": "2026-11-21T13:00:00.000Z",
-      "summary": "Both 18 Pro phones feature rear displays used for selfies, notifications, and AI apps. Xiaomi introduced a second screen to its flagship phones with last year's 17 Pros, but didn't release them outside China. That means the new 18 Pro and Pro Max are the first chance I've had to find out if a screen on the back of a phone is any more useful now than it was when Xiaomi last tried it on 2021's Mi 11 Ultra - not to mention earlier efforts by the likes of Nubia and Vivo. After a week or two with both of Xiaomi's new Pro phones, I'm not entirely sold. The rear display has a single, obvious use case - it's helped me take some of the best selfies I've ever managed - but it isn't very useful otherwise. The rest of the phones are gre … Read the full story at The Verge.",
-      "category": "Politics & Geopolitics",
-      "matchedCategories": [
-        "Politics & Geopolitics"
+        "Business Stories"
       ],
       "dateValid": true,
       "score": 48,
       "scoreBreakdown": {
         "relevance": 10,
         "interest": 8,
-        "technical": 4,
-        "storytelling": 2,
+        "technical": 2,
+        "storytelling": 4,
         "freshness": 14,
         "specificity": 10
       },
-      "angle": "Explain the strategic interests, competing sides, and technological consequences.",
+      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
       "coverage": {
-        "status": "searched",
-        "reports": [
-          {
-            "title": "The Xiaomi 18 Pro proves two screens aren’t better than one",
-            "publisher": "The Verge",
-            "publisherUrl": "https://www.theverge.com",
-            "publisherDomain": "theverge.com",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zbWQ0eUJhRUFhWFA0a3k0ZllFakpPSElCWkl2VEMwYkZfRzd1Qk90WXJjd0tremFsRm5HbTJZanVLVUtWN0k2WE5UY0xEQ3hCY1BDdVZkT0JmZUEyRGFnMTFlUU8tUDBXVkFROUhBZw?oc=5",
-            "date": "2026-11-21T13:00:00.000Z",
-            "relevance": 1
-          }
-        ],
-        "publisherCount": 1,
-        "publishers": [
-          "The Verge"
-        ],
-        "note": "Distinct publisher identifiers found; independence and factual accuracy are not verified."
+        "status": "unavailable",
+        "error": "HTTP 503",
+        "reports": [],
+        "publisherCount": 0,
+        "publishers": [],
+        "note": "Coverage search unavailable."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "Business and technology audience",
+        "format": "Company story / Documentary",
+        "warnings": [
+          "Coverage search failed. No conclusion can be drawn about how widely this story is reported."
+        ]
+      }
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Our 2027 Innovators Under 35 competition is now open",
+      "link": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
+      "date": "2026-11-27T10:48:47.000Z",
+      "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations. We’re on the hunt for researchers and founders who are engineering solutions to some of…",
+      "category": "AI & Technology",
+      "matchedCategories": [
+        "AI & Technology"
+      ],
+      "dateValid": true,
+      "score": 48,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 6,
+        "technical": 6,
+        "storytelling": 4,
+        "freshness": 12,
+        "specificity": 10
+      },
+      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
+      "coverage": {
+        "status": "unavailable",
+        "error": "HTTP 503",
+        "reports": [],
+        "publisherCount": 0,
+        "publishers": [],
+        "note": "Coverage search unavailable."
       },
       "recommendation": {
         "priority": "Low",
         "audience": "General technology audience",
         "format": "Explainer / Analysis",
         "warnings": [
-          "Few matching coverage results found. Search for additional reporting and primary sources."
+          "Coverage search failed. No conclusion can be drawn about how widely this story is reported."
         ]
       }
     },
     {
-      "source": "MIT Technology Review",
-      "title": "The Download: AI learns to smell and hydropower struggles",
-      "link": "https://www.technologyreview.com/2026/11/18/1148845/the-download-ai-learns-to-smell-hydropower-struggles/",
-      "date": "2026-11-18T13:10:00.000Z",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. This smell startup says its AI nose is as good as a human’s In a New Jersey lab, researchers are trying to sniff every odor on Earth. Their careful notes—“nutty,” “peachy,”…",
+      "source": "TechCrunch",
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "date": "2026-11-26T20:03:54.000Z",
+      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
       "category": "AI & Technology",
       "matchedCategories": [
         "AI & Technology",
-        "Business Stories"
+        "Business Stories",
+        "Politics & Geopolitics"
       ],
       "dateValid": true,
       "score": 47,
       "scoreBreakdown": {
-        "relevance": 15,
-        "interest": 8,
+        "relevance": 20,
+        "interest": 4,
         "technical": 6,
         "storytelling": 2,
-        "freshness": 9,
-        "specificity": 7
+        "freshness": 11,
+        "specificity": 4
       },
       "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
       "coverage": {
-        "status": "searched",
+        "status": "unavailable",
+        "error": "HTTP 503",
         "reports": [],
         "publisherCount": 0,
         "publishers": [],
-        "note": "Distinct publisher identifiers found; independence and factual accuracy are not verified."
+        "note": "Coverage search unavailable."
       },
       "recommendation": {
         "priority": "Low",
         "audience": "General technology audience",
         "format": "Explainer / Analysis",
         "warnings": [
-          "Few matching coverage results found. Search for additional reporting and primary sources."
+          "Coverage search failed. No conclusion can be drawn about how widely this story is reported."
         ]
       }
     },
     {
       "source": "The Verge",
-      "title": "Amazon is complaining about NYC Council on shipping labels, too",
-      "link": "https://www.theverge.com/tech/1039564/amazon-nyc-council-packages-shipping-label",
-      "date": "2026-11-21T21:59:31.000Z",
-      "summary": "Amazon is getting increasingly aggressive about not wanting to employ its army of delivery workers. | Photo: The Verge Amazon is leaving no venue unexplored in its fight against the New York City Council and the Delivery Protection Act. The company is now putting labels on shipments claiming that the Council could add up to $5 to any Amazon order. The Delivery Protection Act would effectively ban the sort of third-party arrangements Amazon currently uses to deliver many packages, including small companies and independent contractors. Last-mile delivery firms operating warehouses would need to be licensed by the city and directly employ their workers. Earlier this week, Amazon started showing notifications in its mobile app and on its website reading \"Attent … Read the full story at The Verge.",
+      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "link": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "date": "2026-11-28T21:15:00.000Z",
+      "summary": "Govee’s colorful strands are available in a multitude of size options, too. | Image: Govee If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, while the lengthier 150-foot strand is going for around $319.98 ($100 off) via the same retailers (Amazon / Govee). Govee Permanent Outdoor Lights 2 Where to Buy: $179.99 $125.99 at Amazon (50-foot) $279.99 $179.99 at Amazon (100-foot) $179.99 $125.99 at Govee (50-foot) Govee’s Matter-ready lights can display multiple colors at once, with 16 million colors to choose from, 100 preset lighting scenes, and a white light option rated at 40 lumens per bulb. You can decorate your roof or patio with red and green lights for the holidays, or get creative and design your own effects in Govee’s companion app. The app can also use AI to generate lighting designs from text, voice, or photo prompts, while a music mode lets the lights sync to your favorite holiday songs. You can even set tim",
       "category": "Business Stories",
       "matchedCategories": [
         "Business Stories"
@@ -254,255 +187,35 @@
       "scoreBreakdown": {
         "relevance": 10,
         "interest": 6,
-        "technical": 2,
-        "storytelling": 4,
-        "freshness": 14,
-        "specificity": 10
-      },
-      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
-      "coverage": {
-        "status": "searched",
-        "reports": [
-          {
-            "title": "Amazon is complaining about NYC Council on shipping labels, too",
-            "publisher": "The Verge",
-            "publisherUrl": "https://www.theverge.com",
-            "publisherDomain": "theverge.com",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSFNpRmk2WVltNjIwTVJvdHJLMl8yay04ZjRmVWF1VDg5WF9kckpFcHRTYkZEanlWMDM5Z3JMd2ZQdVNnVlVvTHpQRXo4T0Nua0JaMnRXVmV0MjA0WGc3LTJsMUtlSE5YSmRyRnpCVlNaNV9QS2dScVFKNmhRc1U1UVh3TWtyZTA?oc=5",
-            "date": "2026-11-21T21:59:31.000Z",
-            "relevance": 1
-          },
-          {
-            "title": "Amazon is complaining about NYC Council on shipping labels, too",
-            "publisher": "CediRates",
-            "publisherUrl": "https://cedirates.com",
-            "publisherDomain": "cedirates.com",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXczNmlHTXNFa2FBTTYyNFNmODgzX2VycTRjTE8ydDF3YlhaUG5RRGxMdmZvbVBONzNrdDRjN2E3Sk1PMHBXWnpDcWNBdnEzMzM1QjJYTm9uNnExallhVUFFVVJUeW01bUZBQ04tN3FpcDJQeDJpTGw3d0ZpM0lodS1qdHlva1U3eXNpaWpfemtVZ28?oc=5",
-            "date": "2026-11-22T07:27:40.000Z",
-            "relevance": 1
-          }
-        ],
-        "publisherCount": 2,
-        "publishers": [
-          "The Verge",
-          "CediRates"
-        ],
-        "note": "Distinct publisher identifiers found; independence and factual accuracy are not verified."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "Business and technology audience",
-        "format": "Company story / Documentary",
-        "warnings": []
-      }
-    },
-    {
-      "source": "The Verge",
-      "title": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
-      "link": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
-      "date": "2026-11-21T14:00:00.000Z",
-      "summary": "Chess.com is ready to go a lot bigger than chess. After launching Gambit, a gambling-free poker site, earlier this year, the company is now adding 10 more games: backgammon, checkers, go, hearts, mahjong, shogi, sudoku, solitaire, xiangqi, and a Scrabble alternative called word. They're all part of Chess's new Classic Games platform, which is launching its public beta on Saturday on the web and through a new app for iOS and Android. \"Our cofounders have had many people come up to them and say, 'Hey, I run a mahjong night on Wednesdays' or 'I go to this local bar in Chicago with like five people, and we love playing go, but we lack a Chess.c … Read the full story at The Verge.",
-      "category": "Business Stories",
-      "matchedCategories": [
-        "Business Stories"
-      ],
-      "dateValid": true,
-      "score": 46,
-      "scoreBreakdown": {
-        "relevance": 10,
-        "interest": 6,
-        "technical": 2,
-        "storytelling": 4,
-        "freshness": 14,
-        "specificity": 10
-      },
-      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
-      "coverage": {
-        "status": "searched",
-        "reports": [
-          {
-            "title": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
-            "publisher": "The Verge",
-            "publisherUrl": "https://www.theverge.com",
-            "publisherDomain": "theverge.com",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByblVyUWY3VE10UEhOeFBiclh5YTBydmVrcFRUeWhQZUtDZFBHbi1HSGxodnNqVUd6aFZaOXBKRG81RGc2di1JOGxBTVNDVEhrVktSYnpZaGpOb3ZDNXAzOF9CbjNYbW9PcVNOVEExX2ZMZGU3MTE4SURhTQ?oc=5",
-            "date": "2026-11-21T14:00:00.000Z",
-            "relevance": 1
-          },
-          {
-            "title": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
-            "publisher": "Mezha.net",
-            "publisherUrl": "https://mezha.net",
-            "publisherDomain": "mezha.net",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlJpeWZrb0M1NWFibFhIeFVtMzNPUWt0UFZNYjFuek9laGJEbDh6cmg4V2oxMWtFOERRb3dRUFd2ZjFXOWp0b0FkT0pyaU16Y0pXZTNIeTRrdUJvSldQajFoUlc3OXJqbUV3eWI0QTBYeEtoMWFaVDNTTmZZdDdxWUZVWW9mM1k?oc=5",
-            "date": "2026-11-21T14:06:13.000Z",
-            "relevance": 1
-          },
-          {
-            "title": "Chess.com launched a poker site, and it’s planning even more classic games",
-            "publisher": "The Verge",
-            "publisherUrl": "https://www.theverge.com",
-            "publisherDomain": "theverge.com",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTdHZLckNkTDdoZjV6SGgwaEVEYk84S0xaQlJPV3N0Sjc4enVfUXFkQ1p2QWw1MHJJSngzdnp4Rm5mUVNnalRwb0RtMTZMQ2tHZFp5Tm03VFFpTktmVXlDWFlCVi1sWjJyVVhjZWlQMWItbEZw?oc=5",
-            "date": "2026-08-30T07:00:00.000Z",
-            "relevance": 0.4
-          }
-        ],
-        "publisherCount": 2,
-        "publishers": [
-          "The Verge",
-          "Mezha.net"
-        ],
-        "note": "Distinct publisher identifiers found; independence and factual accuracy are not verified."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "Business and technology audience",
-        "format": "Company story / Documentary",
-        "warnings": []
-      }
-    },
-    {
-      "source": "The Verge",
-      "title": "The game of the year is finally here",
-      "link": "https://www.theverge.com/tech/1039433/gta-vi-alfred-6-clockwisetv-installer",
-      "date": "2026-11-21T13:00:00.000Z",
-      "summary": "Hi, friends! Welcome to Installer No. 153, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, thank you for tearing yourself away from GTA to be here, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about nuclear radiation and F1 brains and phone scammers, watching about 10 minutes of Madden before bailing, playing a lot of Madden NFL instead, learning my way around Instagram Edits on the Mac, trying the 12-3-30 workout while watching Mission: Impossible movies in half-hour increments, getting my new Apple HomeView up and running (still don't know why I … Read the full story at The Verge.",
-      "category": "Business Stories",
-      "matchedCategories": [
-        "Business Stories"
-      ],
-      "dateValid": true,
-      "score": 46,
-      "scoreBreakdown": {
-        "relevance": 10,
-        "interest": 8,
-        "technical": 2,
+        "technical": 4,
         "storytelling": 2,
         "freshness": 14,
         "specificity": 10
       },
       "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
       "coverage": {
-        "status": "searched",
-        "reports": [
-          {
-            "title": "The game of the year is finally here",
-            "publisher": "The Verge",
-            "publisherUrl": "https://www.theverge.com",
-            "publisherDomain": "theverge.com",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOanQyTWU5UDQ1OXdrQngwVTY2TFY5VExCeHphSEJSVndPU05Tcms3X3d0cEFlUWp1Z2hualVzN1psT0tnRVFPTkZ3M21zU2k4RGVmRDFaS3YtZWJ1Yjg2MDJ0RGRBNUItaVZpVUZCU0xueFo0UVpkaFV5V1JZd0lyLQ?oc=5",
-            "date": "2026-11-21T13:00:00.000Z",
-            "relevance": 1
-          },
-          {
-            "title": "The smart lock standard that could replace your keys is finally here",
-            "publisher": "The Verge",
-            "publisherUrl": "https://www.theverge.com",
-            "publisherDomain": "theverge.com",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0tPNEdHNWp4d1VTZk5EMWxlZ3BWX1hSM2NGN1hIRUQ3SDFucFgwbTBBZFNEak4xSnZiWjd5VFI3LWlMYXV4NE9WTjBVaVZkcGladDRtZDJzYU5femJZem4xUTJDenZFOUEzXzVIRUxHZnpMcTBoNXlUQjFobmJjcGM1bzNtTkxMQk5ZMDRvMHItVXBlS3czcElFbTBCYTIyS01RM24zX1JHc0ls?oc=5",
-            "date": "2026-02-26T08:00:00.000Z",
-            "relevance": 0.425
-          },
-          {
-            "title": "Intel’s Panther Lake is finally here: These are the Core Ultra 3 chips",
-            "publisher": "The Verge",
-            "publisherUrl": "https://www.theverge.com",
-            "publisherDomain": "theverge.com",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeENyb3ZVUjc0ZmFVY1F3VmxzY3hUUmFIeXZ6Y1hxTFpTekNPenNVRHZOdlBIN2JudDQyNW05TGl2UUNPSFRiOENqZWJhVE16VzhCaDB1TGlCTTNNMVVpVktQc1NJVGlOZVlhZzhmeXptOUVYRE9YTGdfNWd2bEItUkZWWnl0a3FKZHJveW9oQ3I4YjJBaFJ6RlVNZUo2TzBH?oc=5",
-            "date": "2026-01-05T08:00:00.000Z",
-            "relevance": 0.425
-          }
-        ],
-        "publisherCount": 1,
-        "publishers": [
-          "The Verge"
-        ],
-        "note": "Distinct publisher identifiers found; independence and factual accuracy are not verified."
+        "status": "unavailable",
+        "error": "HTTP 503",
+        "reports": [],
+        "publisherCount": 0,
+        "publishers": [],
+        "note": "Coverage search unavailable."
       },
       "recommendation": {
         "priority": "Low",
         "audience": "Business and technology audience",
         "format": "Company story / Documentary",
         "warnings": [
-          "Few matching coverage results found. Search for additional reporting and primary sources."
+          "Coverage search failed. No conclusion can be drawn about how widely this story is reported."
         ]
       }
     },
     {
-      "source": "BBC Technology",
-      "title": "Anthropic becomes one of world's most valuable public companies in stock market debut",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29ggenz12o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-19T23:33:51.000Z",
-      "summary": "Anthropic is the first purely AI company to be publicly listed, creating a test for the entire industry.",
-      "category": "Business Stories",
-      "matchedCategories": [
-        "Business Stories",
-        "AI & Technology"
-      ],
-      "dateValid": true,
-      "score": 46,
-      "scoreBreakdown": {
-        "relevance": 15,
-        "interest": 8,
-        "technical": 4,
-        "storytelling": 4,
-        "freshness": 11,
-        "specificity": 4
-      },
-      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
-      "coverage": {
-        "status": "searched",
-        "reports": [
-          {
-            "title": "Anthropic becomes one of world's most valuable public companies in stock market debut",
-            "publisher": "BBC",
-            "publisherUrl": "https://www.bbc.co.uk",
-            "publisherDomain": "bbc.co.uk",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4bXR0SGt1c3FHQkZVY3AxVTdNODdtMHhVLWVkVU5DR0V0dHk3dGhaQzFBMWdwdXRhb1R6ZzlNRkc0UWxWMmdLQjBkMHlQdS1OdFJZUFRabU9nUDNCemc?oc=5",
-            "date": "2026-11-19T21:38:42.000Z",
-            "relevance": 1
-          },
-          {
-            "title": "Anthropic becomes one of world’s most valuable public companies in stock market debut",
-            "publisher": "Nepal Samaj",
-            "publisherUrl": "https://nepalsamaj.com",
-            "publisherDomain": "nepalsamaj.com",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR2VoUTBfd3VxRUQ3R2dJaUpiak5KUzZ5RmhQRWc3c2tFbUpjM3hFcDZTSTliYjNPSVBoSWR1YmdKMDRVWWJ3SWNxaWJsc25UOV9uTl95MEQ5bjBZSDExeUNuRnRJay14R1VGcFBpSUktR0oybVBKSml1TGlaekw2cGdVU085SWU2NUt4ZEFBNFk5TDM5dEZqdVY2NWxoZE9QeFUybmR0WG9CTXlkemE3Mg?oc=5",
-            "date": "2026-11-20T03:14:10.000Z",
-            "relevance": 1
-          },
-          {
-            "title": "Anthropic becomes one of world's most valuable public companies in stock market debut",
-            "publisher": "Nilepost",
-            "publisherUrl": "https://nilepost.co.ug",
-            "publisherDomain": "nilepost.co.ug",
-            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNEdUek5VUk5HX1FuOTFFUFNHZzhhRG45djVkOFpxaVROVWxyTDdoX2F3aVNKRTBCQU96VndsalNvZDFfdS1SY3Q1QUtzRFczQVlMVVlJOFBDcmNvWWpCNy1PV3JlVTY1V3NaSjNNZ3g0THlfa3FTMUVZYTVscUlYQktseFRWUkJlR1NwMk5ucERZREE5VDdNWjdYMld4YTduNC1JNnNnZVVNeXdieFVoUElSTGwzeElVX011bHFOOGpCdGvSAcMBQVVfeXFMTzRHVHpOVVJOR19RbjkxRVBTR2c4YURuOXY1ZDhacWlUTlVsckw3aF9hd2lTSkUwQkFPelZ3bGpTb2QxX3UtUmN0NUFLc0RXM0FZTFVZSThQQ3Jjb1lqQjctT1dyZVU2NVdzWkozTWd4NEx5X2txUzFFWWE1bHFJWEJLbHhUVlJCZUdTcDJObnBEWURBOVQ3TVo3WDJXeGE3bjQtSTZzZ2VVTXl3YnhVaFBJUkxsM3hJVV9NdWxxTjhqQnRr?oc=5",
-            "date": "2026-11-19T19:03:30.000Z",
-            "relevance": 1
-          }
-        ],
-        "publisherCount": 3,
-        "publishers": [
-          "BBC",
-          "Nepal Samaj",
-          "Nilepost"
-        ],
-        "note": "Distinct publisher identifiers found; independence and factual accuracy are not verified."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "Business and technology audience",
-        "format": "Company story / Documentary",
-        "warnings": []
-      }
-    },
-    {
       "source": "MIT Technology Review",
-      "title": "The Download: a living liver, a billion-dollar battery deal, and AI hype",
-      "link": "https://www.technologyreview.com/2026/11/19/1148979/the-download-liver-kept-alive-sila-battery-deal-ai-hype/",
-      "date": "2026-11-19T13:10:00.000Z",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A human liver has been kept alive outside the body for a record seven weeks Researchers in Australia claim they’ve kept a human liver alive on life support outside the body…",
+      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+      "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
+      "date": "2026-11-27T13:00:00.000Z",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.…",
       "category": "AI & Technology",
       "matchedCategories": [
         "AI & Technology"
@@ -511,13 +224,165 @@
       "score": 46,
       "scoreBreakdown": {
         "relevance": 10,
-        "interest": 10,
-        "technical": 6,
-        "storytelling": 2,
-        "freshness": 11,
-        "specificity": 7
+        "interest": 6,
+        "technical": 4,
+        "storytelling": 4,
+        "freshness": 12,
+        "specificity": 10
       },
       "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
+      "coverage": {
+        "status": "unavailable",
+        "error": "HTTP 503",
+        "reports": [],
+        "publisherCount": 0,
+        "publishers": [],
+        "note": "Coverage search unavailable."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": [
+          "Coverage search failed. No conclusion can be drawn about how widely this story is reported."
+        ]
+      }
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: AI swamping open records, and firefighting for permafrost",
+      "link": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires/",
+      "date": "2026-11-25T13:10:00.000Z",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is straining America’s open records systems AI has intensified investors’ interest in public records. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data…",
+      "category": "AI & Technology",
+      "matchedCategories": [
+        "AI & Technology"
+      ],
+      "dateValid": true,
+      "score": 45,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 8,
+        "technical": 6,
+        "storytelling": 2,
+        "freshness": 9,
+        "specificity": 10
+      },
+      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
+      "coverage": {
+        "status": "unavailable",
+        "error": "HTTP 503",
+        "reports": [],
+        "publisherCount": 0,
+        "publishers": [],
+        "note": "Coverage search unavailable."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": [
+          "Coverage search failed. No conclusion can be drawn about how widely this story is reported."
+        ]
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Almost every great Black Friday deal is still available",
+      "link": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "date": "2026-11-29T00:29:18.000Z",
+      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, though there’s no guarantee of that happening. In the run-up to the event yesterday, we sorted through thousands of deals to find the ones truly worth sharing, with an eye for the products and services we’ve tested here at The Verge. With prices up across multiple categories due to RAMageddon, some deals may not seem as big as in prior years. For example, Apple’s latest MacBook Air recently fell to its pre-price-hike level for the first time since July. That’s a good deal to us, and several other discounts are still taking a similar shape, even as we approach Cyber Monday. AirPods Pro 3 Apple’s AirPods Pro 3 deliver the best noise cancellation and sound quality of any AirPods yet, along with a more comfortable, secure fit and improved water resistance. They also feature built-in heart rate tracking for workouts and support live translations for a handful of languages. Read our review",
+      "category": "Business Stories",
+      "matchedCategories": [
+        "Business Stories"
+      ],
+      "dateValid": true,
+      "score": 44,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 6,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 14,
+        "specificity": 10
+      },
+      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
+      "coverage": {
+        "status": "unavailable",
+        "error": "HTTP 503",
+        "reports": [],
+        "publisherCount": 0,
+        "publishers": [],
+        "note": "Coverage search unavailable."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "Business and technology audience",
+        "format": "Company story / Documentary",
+        "warnings": [
+          "Coverage search failed. No conclusion can be drawn about how widely this story is reported."
+        ]
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "A tech girlie’s Black Friday guide to fabulous nails",
+      "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+      "date": "2026-11-28T20:15:00.000Z",
+      "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime Days. Beauty doesn’t always have to be expensive. Here’s how to get The Verge nail lewks for yourself, the wifey, sister, friend, or significant other. First off, I’m a big fan of both Chillhouse and Olive & June press-ons. Chillhouse has some more of the elevated nail art, while Olive & June always has eye-popping cat’s eye effects, but they’re both affordable. Here’s the Emerald Velvet set in the above photo, priced at $8.40 at Amazon, and the Obsessed Velvet set that was featured in our Apple Watch Series 10 review, priced at just $7.49 at Amazon and Ulta. (I frequently rebuy the latter as it remains my most complimented set to date.) Olive & June press-ons Olive & June nails are super easy to apply, and these are a few of the cat’s eye nails I’ve used in various reviews across the site. Where to Buy: $10 $8.4 at Amazon (Emerald Velvet) $10 $7.49 at Ulta (Obsessed Velvet)",
+      "category": "Business Stories",
+      "matchedCategories": [
+        "Business Stories"
+      ],
+      "dateValid": true,
+      "score": 44,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 6,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 14,
+        "specificity": 10
+      },
+      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
+      "coverage": {
+        "status": "unavailable",
+        "error": "HTTP 503",
+        "reports": [],
+        "publisherCount": 0,
+        "publishers": [],
+        "note": "Coverage search unavailable."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "Business and technology audience",
+        "format": "Company story / Documentary",
+        "warnings": [
+          "Coverage search failed. No conclusion can be drawn about how widely this story is reported."
+        ]
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+      "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+      "date": "2026-11-28T19:15:00.000Z",
+      "summary": "The Birdbuddy Nook, ready to spot some birds. | Photo: Jennifer Pattison Tuohy / The Verge If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbuddy Nook, is on sale directly from Birdbuddy for $84.50 (about $85 off). The solar panel-equipped version is also down to $119 ($70 off), while the upgraded Birdbuddy Home — featuring a larger seed hopper, two solar panels, and support for 5GHz Wi-Fi — is going for $199 ($100 off). Birdbuddy Nook The Birdbuddy Nook is the company’s least expensive and smallest model, and it packs a lot of bang for your buck. Its 4K HDR camera delivers excellent image quality, and a 3.8-cup seed capacity means less frequent refills. An optional solar panel extends the already good battery life. Read our review. Where to Buy: $169 $84.5 at Birdbuddy (non-solar) $189 $119 at Birdbuddy (solar) Birdbuddy Home The Birdbuddy Home has the same 4K HDR camera as the Nook, a larger 6.4-cup seed capacity, and support for both 2",
+      "category": "Business Stories",
+      "matchedCategories": [
+        "Business Stories"
+      ],
+      "dateValid": true,
+      "score": 44,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 4,
+        "technical": 2,
+        "storytelling": 4,
+        "freshness": 14,
+        "specificity": 10
+      },
+      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
       "coverage": {
         "status": "not_checked",
         "publisherCount": 0,
@@ -527,236 +392,21 @@
       },
       "recommendation": {
         "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
+        "audience": "Business and technology audience",
+        "format": "Company story / Documentary",
         "warnings": []
       }
     },
     {
       "source": "TechCrunch",
-      "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-      "link": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-      "date": "2026-11-21T16:00:00.000Z",
-      "summary": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.",
-      "category": "Business Stories",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "date": "2026-11-28T20:45:00.000Z",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "category": "AI & Technology",
       "matchedCategories": [
-        "Business Stories",
-        "Politics & Geopolitics"
-      ],
-      "dateValid": true,
-      "score": 45,
-      "scoreBreakdown": {
-        "relevance": 15,
-        "interest": 6,
-        "technical": 4,
-        "storytelling": 2,
-        "freshness": 14,
-        "specificity": 4
-      },
-      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "Business and technology audience",
-        "format": "Company story / Documentary",
-        "warnings": []
-      }
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "The AI Hype Index: AI is everywhere",
-      "link": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-      "date": "2026-11-18T14:42:44.000Z",
-      "summary": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean someone’s rooms. Go to the supermarket, and…",
-      "category": "Business Stories",
-      "matchedCategories": [
-        "Business Stories",
-        "AI & Technology"
-      ],
-      "dateValid": true,
-      "score": 45,
-      "scoreBreakdown": {
-        "relevance": 15,
-        "interest": 4,
-        "technical": 6,
-        "storytelling": 4,
-        "freshness": 9,
-        "specificity": 7
-      },
-      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "Business and technology audience",
-        "format": "Company story / Documentary",
-        "warnings": []
-      }
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "This smell startup says its AI nose is as good as a human’s",
-      "link": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-      "date": "2026-11-18T10:20:30.000Z",
-      "summary": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are cross-referenced with a chemical analysis to create a rich set of training data for what AI startup Osmo calls the world’s first foundation…",
-      "category": "Business Stories",
-      "matchedCategories": [
+        "AI & Technology",
         "Business Stories"
-      ],
-      "dateValid": true,
-      "score": 45,
-      "scoreBreakdown": {
-        "relevance": 10,
-        "interest": 10,
-        "technical": 4,
-        "storytelling": 2,
-        "freshness": 9,
-        "specificity": 10
-      },
-      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "Business and technology audience",
-        "format": "Company story / Documentary",
-        "warnings": []
-      }
-    },
-    {
-      "source": "The Verge",
-      "title": "Amazon’s first digital photo frame is up to 50 percent off for Black Friday",
-      "link": "https://www.theverge.com/gadgets/1038762/amazon-alexa-photo-frame-black-friday-2026-deal-sale",
-      "date": "2026-11-21T16:00:00.000Z",
-      "summary": "Amazon only announced its first digital photo frame less than a month ago, but it’s already getting a sizable discount for Black Friday. You can currently grab the Alexa Photo Frame at Amazon and Best Buy starting at $114 ($115 off), making it a great holiday gift for anyone who loves displaying family photos. If you prefer the walnut trim over the birch or standard black models, it’s also on sale at Best Buy for $134.99 ($95 off) — which, like with the others, is the first discount we’ve seen. Amazon Alexa Photo Frame Where to Buy: $229.99 $114.99 at Amazon (birch) $199.99 $114.99 at Best Buy (black) $229.99 $134.99 at Best Buy (walnut) The Alexa Photo Frame features a 10-inch, semi-matte touchscreen that’s designed to make digital photos look more natural, with built-in light sensors that automatically adjust brightness throughout the day. It displays images from Amazon Photos, which supports uploads from both iOS and Android devices, including photos stored in iCloud. You can choose which people or albums to display, or let Alexa Plus do the work, which often results in photos based on your facial expression, the season, and even the lighting. You can also search for specific ph",
-      "category": "Business Stories",
-      "matchedCategories": [
-        "Business Stories"
-      ],
-      "dateValid": true,
-      "score": 44,
-      "scoreBreakdown": {
-        "relevance": 10,
-        "interest": 6,
-        "technical": 2,
-        "storytelling": 2,
-        "freshness": 14,
-        "specificity": 10
-      },
-      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "Business and technology audience",
-        "format": "Company story / Documentary",
-        "warnings": []
-      }
-    },
-    {
-      "source": "The Verge",
-      "title": "Our go-to earbuds for taking calls have fallen to their lowest price to date",
-      "link": "https://www.theverge.com/gadgets/1039160/anker-soundcore-liberty-5-pro-black-friday-2026-deal-sale",
-      "date": "2026-11-21T14:55:28.000Z",
-      "summary": "The Liberty 5 Pro are Soundcore’s most ambitious earbuds to date. | Photo: John Higgins / The Verge If you’re looking for a new pair of earbuds, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, and Walmart right now. That’s the lowest price we’ve seen for Anker’s excellent wireless earbuds, which normally retail for $169.99 and come in four colors (black, white, blue, and pink) all of which are discounted through November 30th as part of Anker’s ongoing Black Friday promo. Soundcore Liberty 5 Pro Where to Buy: $169.99 $129.99 at Amazon $169.99 $129.99 at Walmart $169.99 $129.99 at Best Buy While the Liberty 5 Pro have a number of great features — including support LDAC for high-res audio and an IP55 dust and water resistance rating — the call quality is what stands out. The microphone does an impressive job cutting out background noise, and my colleague John Higgins praised the Liberty 5 Pro for filtering out emergency vehicles, arborists cutting tree branches, and even loud children. The active noise cancellation is excellent, which helps when you’re trying to hear someone on the other end of the phone whose earbuds aren’t as clear as yours. The charging ca",
-      "category": "Business Stories",
-      "matchedCategories": [
-        "Business Stories"
-      ],
-      "dateValid": true,
-      "score": 44,
-      "scoreBreakdown": {
-        "relevance": 10,
-        "interest": 6,
-        "technical": 2,
-        "storytelling": 2,
-        "freshness": 14,
-        "specificity": 10
-      },
-      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "Business and technology audience",
-        "format": "Company story / Documentary",
-        "warnings": []
-      }
-    },
-    {
-      "source": "BBC Technology",
-      "title": "Anthropic raises $81bn in record-breaking stock market debut",
-      "link": "https://www.bbc.co.uk/news/articles/c6742m39xgzxo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-19T15:58:58.000Z",
-      "summary": "The company behind the Claude chatbot will become one of the most valuable firms in the world.",
-      "category": "Business Stories",
-      "matchedCategories": [
-        "Business Stories",
-        "AI & Technology"
-      ],
-      "dateValid": true,
-      "score": 44,
-      "scoreBreakdown": {
-        "relevance": 15,
-        "interest": 8,
-        "technical": 2,
-        "storytelling": 4,
-        "freshness": 11,
-        "specificity": 4
-      },
-      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "Business and technology audience",
-        "format": "Company story / Documentary",
-        "warnings": [
-          "The available summary is short. Read the original article."
-        ]
-      }
-    },
-    {
-      "source": "Ars Technica",
-      "title": "SpaceX's Starshield troubles in Ukraine could threaten its broader military business",
-      "link": "https://arstechnica.com/space/2026/11/incoming-house-chair-threatens-spacex-funding-over-ukraine-controversy/",
-      "date": "2026-11-20T22:16:51.000Z",
-      "summary": "\"Explain the changes that were made to the Starshield service in October 2026.\"",
-      "category": "Business Stories",
-      "matchedCategories": [
-        "Business Stories",
-        "Military Technology"
       ],
       "dateValid": true,
       "score": 43,
@@ -764,45 +414,8 @@
         "relevance": 15,
         "interest": 4,
         "technical": 2,
-        "storytelling": 2,
-        "freshness": 13,
-        "specificity": 7
-      },
-      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "Business and technology audience",
-        "format": "Company story / Documentary",
-        "warnings": [
-          "The available summary is short. Read the original article."
-        ]
-      }
-    },
-    {
-      "source": "TechCrunch",
-      "title": "Experts warn: Nearly everyone in AI is susceptible to a honey-trap scheme right now",
-      "link": "https://techcrunch.com/2026/11/20/experts-warn-nearly-everyone-in-ai-is-susceptible-to-a-honey-trap-scheme-right-now/",
-      "date": "2026-11-20T20:58:29.000Z",
-      "summary": "Techies are building technology that can advance all aspects of the world — but can they protect their hearts? That's the vulnerability that honey pots exploit.",
-      "category": "AI & Technology",
-      "matchedCategories": [
-        "AI & Technology"
-      ],
-      "dateValid": true,
-      "score": 41,
-      "scoreBreakdown": {
-        "relevance": 10,
-        "interest": 6,
-        "technical": 6,
-        "storytelling": 2,
-        "freshness": 13,
+        "storytelling": 4,
+        "freshness": 14,
         "specificity": 4
       },
       "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
@@ -822,23 +435,135 @@
     },
     {
       "source": "TechCrunch",
-      "title": "Bending Spoons buys Mailchimp for $3.68B",
-      "link": "https://techcrunch.com/2026/11/20/bending-spoons-buys-mailchimp-for-3-68-billion/",
-      "date": "2026-11-20T16:16:06.000Z",
-      "summary": "Intuit acquired the company in 2021 for roughly $12 billion, so it looks like Bending Spoons is getting quite a bargain.",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "date": "2026-11-28T17:46:47.000Z",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "category": "AI & Technology",
+      "matchedCategories": [
+        "AI & Technology",
+        "Business Stories"
+      ],
+      "dateValid": true,
+      "score": 43,
+      "scoreBreakdown": {
+        "relevance": 15,
+        "interest": 6,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 14,
+        "specificity": 4
+      },
+      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": [
+          "The available summary is short. Read the original article."
+        ]
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "date": "2026-11-28T14:00:00.000Z",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "category": "Business Stories",
+      "matchedCategories": [
+        "Business Stories",
+        "Politics & Geopolitics"
+      ],
+      "dateValid": true,
+      "score": 43,
+      "scoreBreakdown": {
+        "relevance": 15,
+        "interest": 4,
+        "technical": 4,
+        "storytelling": 2,
+        "freshness": 14,
+        "specificity": 4
+      },
+      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "Business and technology audience",
+        "format": "Company story / Documentary",
+        "warnings": [
+          "The available summary is short. Read the original article."
+        ]
+      }
+    },
+    {
+      "source": "BBC Technology",
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T16:01:09.000Z",
+      "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
+      "category": "AI & Technology",
+      "matchedCategories": [
+        "AI & Technology",
+        "Politics & Geopolitics"
+      ],
+      "dateValid": true,
+      "score": 43,
+      "scoreBreakdown": {
+        "relevance": 15,
+        "interest": 4,
+        "technical": 4,
+        "storytelling": 2,
+        "freshness": 14,
+        "specificity": 4
+      },
+      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": []
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "date": "2026-11-28T18:54:58.000Z",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading: Drag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate. And: Move this slider to make background objects appear closer or farther away. The Photo Assistant's move and erase settings also say you can \"change the angle and perspective of y … Read the full story at The Verge.",
       "category": "Business Stories",
       "matchedCategories": [
         "Business Stories"
       ],
       "dateValid": true,
-      "score": 41,
+      "score": 42,
       "scoreBreakdown": {
         "relevance": 10,
-        "interest": 6,
+        "interest": 4,
         "technical": 2,
-        "storytelling": 4,
-        "freshness": 12,
-        "specificity": 7
+        "storytelling": 2,
+        "freshness": 14,
+        "specificity": 10
       },
       "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
       "coverage": {
@@ -856,15 +581,120 @@
       }
     },
     {
+      "source": "The Verge",
+      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+      "link": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+      "date": "2026-11-28T18:15:00.000Z",
+      "summary": "The aptly titled SharePower comes in four colors, including a crystal pink option. | Image: Nimble Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount extends to all four colors, too, though the blue hue is currently only available directly from Nimble. Nimble SharePower Portable Charger Where to Buy: $79.95 $59.96 at Amazon $79.95 $59.97 at Nimble (at checkout) The SharePower’s unique magnetic design lets you operate the power brick as either one 10,000mAh charger or two individual 5,000mAh chargers. Each half can charge devices over USB-C PD at up to 20W, and both halves include a USB-C connection for receiving a cable. One half has a stationary USB-C plug, while the other has a short USB-C cable that doubles as a handle; it also includes a 2.4ft USB-C cable.",
+      "category": "Business Stories",
+      "matchedCategories": [
+        "Business Stories"
+      ],
+      "dateValid": true,
+      "score": 42,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 4,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 14,
+        "specificity": 10
+      },
+      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "Business and technology audience",
+        "format": "Company story / Documentary",
+        "warnings": []
+      }
+    },
+    {
+      "source": "The Verge",
+      "title": "Here’s what other Verge readers bought during Black Friday",
+      "link": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+      "date": "2026-11-28T16:17:05.000Z",
+      "summary": "The Xteink X4 Classic has been a popular product during Black Friday. | Photo: Andrew Liszewski / The Verge We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the holidays, some people care more about novelty above all else. They just want to gift something cool (or get something nice for themselves). Deals on streaming services were extremely popular with readers this year because the savings are outstanding, and I think most of us are sick of paying an arm and a leg for monthly access. You can save big on Disney Plus, Hulu, HBO Max, Peacock, and even Apple TV. Streaming aside, Verge readers proved they have good taste in gear, as you can see below in our small collection of the most-bought products. AirPods Pro 3 Apple’s AirPods Pro 3 deliver the best noise cancellation and sound quality of any AirPods yet, along with a more comfortable, secure fit and improved water resistance. They also feature built-in heart rate tracking for workouts and support live translations for a handful of languages. Read our review. Where to Buy: $249 $149 at Amazon $249 ",
+      "category": "Business Stories",
+      "matchedCategories": [
+        "Business Stories"
+      ],
+      "dateValid": true,
+      "score": 42,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 4,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 14,
+        "specificity": 10
+      },
+      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "Business and technology audience",
+        "format": "Company story / Documentary",
+        "warnings": []
+      }
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The Download: Better bionic hands and AI’s natural-gas boom",
+      "link": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
+      "date": "2026-11-26T13:10:00.000Z",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest…",
+      "category": "AI & Technology",
+      "matchedCategories": [
+        "AI & Technology"
+      ],
+      "dateValid": true,
+      "score": 42,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 6,
+        "technical": 6,
+        "storytelling": 2,
+        "freshness": 11,
+        "specificity": 7
+      },
+      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": []
+      }
+    },
+    {
       "source": "TechCrunch",
-      "title": "California AG subpoenas Nvidia over worries about Huang’s ties with China",
-      "link": "https://techcrunch.com/2026/11/20/california-ag-subpoenas-nvidia-over-worries-about-huangs-ties-with-china/",
-      "date": "2026-11-20T13:21:11.000Z",
-      "summary": "\"The conduct of Nvidia and its former CEO raises bright red flags, including about the ways in which the company may have misled investors,\" California AG Rob Bonta said.",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "date": "2026-11-28T22:28:01.000Z",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
       "category": "Business Stories",
       "matchedCategories": [
         "Business Stories",
-        "Politics & Geopolitics"
+        "Military Technology"
       ],
       "dateValid": true,
       "score": 41,
@@ -872,43 +702,8 @@
         "relevance": 15,
         "interest": 4,
         "technical": 2,
-        "storytelling": 4,
-        "freshness": 12,
-        "specificity": 4
-      },
-      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "Business and technology audience",
-        "format": "Company story / Documentary",
-        "warnings": []
-      }
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Google rolls out new search homepage with AI chat history and no search button",
-      "link": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-      "date": "2026-11-20T21:58:29.000Z",
-      "summary": "Google search is making it even easier to access AI tools on the search page.",
-      "category": "Business Stories",
-      "matchedCategories": [
-        "Business Stories"
-      ],
-      "dateValid": true,
-      "score": 41,
-      "scoreBreakdown": {
-        "relevance": 10,
-        "interest": 6,
-        "technical": 4,
-        "storytelling": 4,
-        "freshness": 13,
+        "storytelling": 2,
+        "freshness": 14,
         "specificity": 4
       },
       "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
@@ -929,58 +724,23 @@
       }
     },
     {
-      "source": "MIT Technology Review",
-      "title": "The Download: inside the quest to make our minds immortal",
-      "link": "https://www.technologyreview.com/2026/11/20/1149371/the-download-quest-to-make-minds-immortal/",
-      "date": "2026-11-20T13:10:00.000Z",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. What we learned when our Roundtables explored the quest to make minds immortal To preserve our sense of self, some scientists are working on ways to keep our brains going—even beyond…",
-      "category": "AI & Technology",
-      "matchedCategories": [
-        "AI & Technology"
-      ],
-      "dateValid": true,
-      "score": 41,
-      "scoreBreakdown": {
-        "relevance": 10,
-        "interest": 6,
-        "technical": 4,
-        "storytelling": 2,
-        "freshness": 12,
-        "specificity": 7
-      },
-      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": []
-      }
-    },
-    {
-      "source": "TechCrunch",
-      "title": "Startup sues Apple in India over tap-to-share contacts feature",
-      "link": "https://techcrunch.com/2026/11/20/startup-sues-apple-in-india-over-tap-to-share-contacts-feature/",
-      "date": "2026-11-21T04:00:00.000Z",
-      "summary": "A U.S. startup is seeking $162 million in damages and an injunction to impact iPhone and Apple Watch imports to India.",
+      "source": "The Verge",
+      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+      "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+      "date": "2026-11-28T16:04:47.000Z",
+      "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra ​Modi's Bharatiya Janata Party (BJP) and censoring Congress party accounts. Last week, protesters allegedly breached Meta offices in Delhi, demanding the company reinstate party leaders' accounts. While some were reinstated, a representative of the Congress party's youth wing, Manu Jain, told Reuters that \"thousands\" more remain restricted, and the party h … Read the full story at The Verge.",
       "category": "Business Stories",
       "matchedCategories": [
         "Business Stories"
       ],
       "dateValid": true,
-      "score": 40,
+      "score": 41,
       "scoreBreakdown": {
         "relevance": 10,
-        "interest": 6,
+        "interest": 4,
         "technical": 2,
-        "storytelling": 2,
-        "freshness": 13,
+        "storytelling": 4,
+        "freshness": 14,
         "specificity": 7
       },
       "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
@@ -999,11 +759,49 @@
       }
     },
     {
-      "source": "TechCrunch",
-      "title": "Apple may be developing its own AI agent that runs your Mac",
-      "link": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-      "date": "2026-11-20T00:56:01.000Z",
-      "summary": "The iPhone maker appears to be building agents that can compete with the likes of Meta Muse, Instinct, Claude, and OpenAI Dots.",
+      "source": "BBC Technology",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T11:35:34.000Z",
+      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+      "category": "AI & Technology",
+      "matchedCategories": [
+        "AI & Technology",
+        "Business Stories"
+      ],
+      "dateValid": true,
+      "score": 41,
+      "scoreBreakdown": {
+        "relevance": 15,
+        "interest": 4,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 14,
+        "specificity": 4
+      },
+      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": [
+          "The available summary is short. Read the original article."
+        ]
+      }
+    },
+    {
+      "source": "BBC Technology",
+      "title": "Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang",
+      "link": "https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-25T10:03:12.000Z",
+      "summary": "The BBC's technology and AI editor on how Nvidia's boss made himself impossible to fire.",
       "category": "AI & Technology",
       "matchedCategories": [
         "AI & Technology",
@@ -1014,187 +812,12 @@
       "scoreBreakdown": {
         "relevance": 15,
         "interest": 4,
-        "technical": 4,
-        "storytelling": 2,
-        "freshness": 11,
-        "specificity": 4
-      },
-      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": []
-      }
-    },
-    {
-      "source": "TechCrunch",
-      "title": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-      "link": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-      "date": "2026-11-20T19:53:41.000Z",
-      "summary": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-      "category": "Business Stories",
-      "matchedCategories": [
-        "Business Stories"
-      ],
-      "dateValid": true,
-      "score": 39,
-      "scoreBreakdown": {
-        "relevance": 10,
-        "interest": 4,
-        "technical": 4,
-        "storytelling": 4,
-        "freshness": 13,
-        "specificity": 4
-      },
-      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "Business and technology audience",
-        "format": "Company story / Documentary",
-        "warnings": []
-      }
-    },
-    {
-      "source": "BBC Technology",
-      "title": "GTA 6 sales hit $3.8bn in a single day - the biggest entertainment launch in history",
-      "link": "https://www.bbc.co.uk/news/articles/c9zr5nyv5dj2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-20T22:53:24.000Z",
-      "summary": "The mammoth figure surpasses every video game launch and single-day film box office record.",
-      "category": "General Technology",
-      "matchedCategories": [],
-      "dateValid": true,
-      "score": 39,
-      "scoreBreakdown": {
-        "relevance": 5,
-        "interest": 8,
-        "technical": 2,
-        "storytelling": 4,
-        "freshness": 13,
-        "specificity": 7
-      },
-      "angle": "Explain the idea, why it matters, and how it could affect the future.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": [
-          "The available summary is short. Read the original article."
-        ]
-      }
-    },
-    {
-      "source": "BBC Technology",
-      "title": "Trump threatens ban on US firms building AI data centres overseas",
-      "link": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-20T20:54:12.000Z",
-      "summary": "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time.",
-      "category": "Politics & Geopolitics",
-      "matchedCategories": [
-        "Politics & Geopolitics"
-      ],
-      "dateValid": true,
-      "score": 39,
-      "scoreBreakdown": {
-        "relevance": 10,
-        "interest": 6,
-        "technical": 4,
-        "storytelling": 2,
-        "freshness": 13,
-        "specificity": 4
-      },
-      "angle": "Explain the strategic interests, competing sides, and technological consequences.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": []
-      }
-    },
-    {
-      "source": "TechCrunch",
-      "title": "A tale of two Nvidias",
-      "link": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-      "date": "2026-11-21T21:07:42.000Z",
-      "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-      "category": "Business Stories",
-      "matchedCategories": [
-        "Business Stories"
-      ],
-      "dateValid": true,
-      "score": 38,
-      "scoreBreakdown": {
-        "relevance": 10,
-        "interest": 4,
-        "technical": 2,
-        "storytelling": 4,
-        "freshness": 14,
-        "specificity": 4
-      },
-      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "Business and technology audience",
-        "format": "Company story / Documentary",
-        "warnings": []
-      }
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Rocket Report: A weekend of ups and downs; Stoke celebrates engine milestone",
-      "link": "https://arstechnica.com/space/2026/11/rocket-report-a-weekend-of-ups-and-downs-stoke-celebrates-engine-milestone/",
-      "date": "2026-11-20T13:35:45.000Z",
-      "summary": "Russia launched a Soyuz rocket with satellites to help enable drone attacks over Ukraine.",
-      "category": "Military Technology",
-      "matchedCategories": [
-        "Military Technology"
-      ],
-      "dateValid": true,
-      "score": 38,
-      "scoreBreakdown": {
-        "relevance": 10,
-        "interest": 4,
         "technical": 6,
         "storytelling": 2,
-        "freshness": 12,
+        "freshness": 9,
         "specificity": 4
       },
-      "angle": "Explore the engineering, history, capabilities, limitations, and strategic role.",
+      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
       "coverage": {
         "status": "not_checked",
         "publisherCount": 0,
@@ -1204,30 +827,66 @@
       },
       "recommendation": {
         "priority": "Low",
-        "audience": "Technology and defense enthusiasts",
-        "format": "Engineering analysis / Documentary",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
         "warnings": [
           "The available summary is short. Read the original article."
         ]
       }
     },
     {
+      "source": "TechCrunch",
+      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+      "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+      "date": "2026-11-25T19:44:24.000Z",
+      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
+      "category": "AI & Technology",
+      "matchedCategories": [
+        "AI & Technology",
+        "Business Stories"
+      ],
+      "dateValid": true,
+      "score": 39,
+      "scoreBreakdown": {
+        "relevance": 15,
+        "interest": 4,
+        "technical": 4,
+        "storytelling": 2,
+        "freshness": 10,
+        "specificity": 4
+      },
+      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": []
+      }
+    },
+    {
       "source": "The Verge",
-      "title": "John Roberts, the voice of Linda Belcher, is just happy to finish a thing",
-      "link": "https://www.theverge.com/report/1038463/john-roberts-linda-belcher-bobs-burgers-interview",
-      "date": "2026-11-21T16:00:00.000Z",
-      "summary": "You probably know John Roberts best as the voice of Linda Belcher on Bob's Burgers. The show just wrapped up its 16th season and shows no signs of slowing down anytime soon. The show remains a reliable source of laughs, top-notch puns, and frankly wholesome fun. Comedy is just part of Roberts' life, however. In addition to his appearances on Gravity Falls and Comedy Bang! Bang!, he's also a musician with deep roots in New York City's queer nightlife scene. He just released his latest record, I Am, on Friday, and it dabbles in '80s pop, '90s house, and even dashes of '00s rave. But while the record sounds made for the dance floor, it actuall … Read the full story at The Verge.",
+      "title": "People are pissed about Shrek 5’s new look",
+      "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "date": "2026-11-28T20:04:57.000Z",
+      "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even more ire. In the clip, Shrek rides up on his onion carriage, then a ton of characters pile out, clown car-style, including Fiona and their children, Pinocchio, the Big Bad Wolf, the Three Little Pigs, the Three Blind Mice, the Gingerbread Man, two Gingerbread Ladies, Dragon, and Donkey. Whole swamp pulled up for this one. pic.twitt … Read the full story at The Verge.",
       "category": "General Technology",
       "matchedCategories": [],
       "dateValid": true,
-      "score": 38,
+      "score": 39,
       "scoreBreakdown": {
         "relevance": 5,
-        "interest": 8,
+        "interest": 6,
         "technical": 2,
         "storytelling": 2,
         "freshness": 14,
-        "specificity": 7
+        "specificity": 10
       },
       "angle": "Explain the idea, why it matters, and how it could affect the future.",
       "coverage": {
@@ -1245,23 +904,23 @@
       }
     },
     {
-      "source": "BBC Technology",
-      "title": "Tech stock sell-off drags markets down as Anthropic shares slide",
-      "link": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-20T22:42:47.000Z",
-      "summary": "Pressures weighed on US markets, with the S&P 500 and the Dow Jones Industrial Average pushed into correction territory.",
+      "source": "MIT Technology Review",
+      "title": "The Download: AI’s gas power boom and a consciousness reality check",
+      "link": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/",
+      "date": "2026-11-24T13:10:00.000Z",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Data centers are getting their own natural gas power plants One of the biggest obstacles to building a data center is getting approval to connect to the grid, a wait that…",
       "category": "AI & Technology",
       "matchedCategories": [
         "AI & Technology"
       ],
       "dateValid": true,
-      "score": 38,
+      "score": 39,
       "scoreBreakdown": {
         "relevance": 10,
-        "interest": 4,
-        "technical": 2,
+        "interest": 6,
+        "technical": 6,
         "storytelling": 2,
-        "freshness": 13,
+        "freshness": 8,
         "specificity": 7
       },
       "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
@@ -1280,11 +939,47 @@
       }
     },
     {
-      "source": "MIT Technology Review",
-      "title": "What a billion-dollar deal says about the US battery market",
-      "link": "https://www.technologyreview.com/2026/11/19/1148922/sila-panasonic-battery-deal/",
-      "date": "2026-11-19T11:00:00.000Z",
-      "summary": "After a tough few years littered with some high-profile failures, there’s some positive news for next-generation batteries in the US. Sila just signed an agreement with Panasonic Energy, a global battery manufacturer, to supply silicon-carbon anode material, a possible key to smaller, lighter batteries. It’s a deal that Sila says could be worth more than…",
+      "source": "TechCrunch",
+      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "date": "2026-11-26T16:00:00.000Z",
+      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+      "category": "AI & Technology",
+      "matchedCategories": [
+        "AI & Technology",
+        "Business Stories"
+      ],
+      "dateValid": true,
+      "score": 38,
+      "scoreBreakdown": {
+        "relevance": 15,
+        "interest": 4,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 11,
+        "specificity": 4
+      },
+      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": []
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+      "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+      "date": "2026-11-25T17:35:58.000Z",
+      "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
       "category": "Business Stories",
       "matchedCategories": [
         "Business Stories"
@@ -1294,9 +989,9 @@
       "scoreBreakdown": {
         "relevance": 10,
         "interest": 6,
-        "technical": 2,
+        "technical": 4,
         "storytelling": 2,
-        "freshness": 11,
+        "freshness": 9,
         "specificity": 7
       },
       "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
@@ -1316,23 +1011,25 @@
     },
     {
       "source": "Ars Technica",
-      "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-      "link": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-      "date": "2026-11-20T21:47:10.000Z",
-      "summary": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
-      "category": "General Technology",
-      "matchedCategories": [],
+      "title": "Google search alternative Kagi launches Gmail rival",
+      "link": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/",
+      "date": "2026-11-25T20:57:09.000Z",
+      "summary": "The pitch is an unusual combination of privacy promises and AI features.",
+      "category": "Business Stories",
+      "matchedCategories": [
+        "Business Stories"
+      ],
       "dateValid": true,
-      "score": 37,
+      "score": 36,
       "scoreBreakdown": {
-        "relevance": 5,
-        "interest": 6,
+        "relevance": 10,
+        "interest": 4,
         "technical": 4,
-        "storytelling": 2,
-        "freshness": 13,
-        "specificity": 7
+        "storytelling": 4,
+        "freshness": 10,
+        "specificity": 4
       },
-      "angle": "Explain the idea, why it matters, and how it could affect the future.",
+      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
       "coverage": {
         "status": "not_checked",
         "publisherCount": 0,
@@ -1342,8 +1039,8 @@
       },
       "recommendation": {
         "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
+        "audience": "Business and technology audience",
+        "format": "Company story / Documentary",
         "warnings": [
           "The available summary is short. Read the original article."
         ]
@@ -1351,163 +1048,25 @@
     },
     {
       "source": "BBC Technology",
-      "title": "In a year of AI solving maths problems, an Anthropic worker says he may have cracked the biggest",
-      "link": "https://www.bbc.co.uk/news/articles/c6pqr2g7w059o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-20T23:08:57.000Z",
-      "summary": "A mathematician at Anthropic says he used an AI to prove the famed Riemann hypothesis, though verification will take some time.",
-      "category": "AI & Technology",
+      "title": "US attorney general dodges questions about Nvidia investigation",
+      "link": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-25T03:44:07.000Z",
+      "summary": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement.",
+      "category": "Business Stories",
       "matchedCategories": [
-        "AI & Technology"
-      ],
-      "dateValid": true,
-      "score": 37,
-      "scoreBreakdown": {
-        "relevance": 10,
-        "interest": 4,
-        "technical": 4,
-        "storytelling": 2,
-        "freshness": 13,
-        "specificity": 4
-      },
-      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": []
-      }
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "A human liver has been kept alive outside the body for a record seven weeks",
-      "link": "https://www.technologyreview.com/2026/11/19/1148934/a-human-liver-has-been-kept-alive-outside-the-body-for-seven-weeks-setting-a-record/",
-      "date": "2026-11-19T12:00:00.000Z",
-      "summary": "Researchers in Australia claim they’ve kept a human liver alive, on life support, outside the body for seven weeks, opening up speculative new possibilities in biomedical engineering. The feat, whose details are pending publication, was carried out in Sydney after a team led by surgeon and inventor Carlo Pulitano connected a donated liver to a…",
-      "category": "General Technology",
-      "matchedCategories": [],
-      "dateValid": true,
-      "score": 37,
-      "scoreBreakdown": {
-        "relevance": 5,
-        "interest": 8,
-        "technical": 4,
-        "storytelling": 2,
-        "freshness": 11,
-        "specificity": 7
-      },
-      "angle": "Explain the idea, why it matters, and how it could affect the future.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": []
-      }
-    },
-    {
-      "source": "TechCrunch",
-      "title": "Super-hot rock geothermal could end data center energy woes",
-      "link": "https://techcrunch.com/2026/11/20/super-hot-rock-geothermal-could-end-data-center-energy-woes/",
-      "date": "2026-11-20T18:34:00.000Z",
-      "summary": "New geothermal startups are betting that they can leapfrog today's leaders to deliver terawatts of electricity nearly anywhere.",
-      "category": "AI & Technology",
-      "matchedCategories": [
-        "AI & Technology"
-      ],
-      "dateValid": true,
-      "score": 36,
-      "scoreBreakdown": {
-        "relevance": 10,
-        "interest": 6,
-        "technical": 2,
-        "storytelling": 2,
-        "freshness": 12,
-        "specificity": 4
-      },
-      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": []
-      }
-    },
-    {
-      "source": "Ars Technica",
-      "title": "SpaceX lenders don’t want Elon Musk launching their collateral into space",
-      "link": "https://arstechnica.com/space/2026/11/spacex-lenders-dont-want-elon-musk-launching-their-collateral-into-space/",
-      "date": "2026-11-20T14:15:21.000Z",
-      "summary": "Bondholders want SpaceX’s valuable chip collateral kept on Earth and within reach.",
-      "category": "AI & Technology",
-      "matchedCategories": [
-        "AI & Technology"
+        "Business Stories"
       ],
       "dateValid": true,
       "score": 36,
       "scoreBreakdown": {
         "relevance": 10,
         "interest": 4,
-        "technical": 4,
-        "storytelling": 2,
-        "freshness": 12,
-        "specificity": 4
-      },
-      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": [
-          "The available summary is short. Read the original article."
-        ]
-      }
-    },
-    {
-      "source": "The Verge",
-      "title": "The FBI and USDA were reportedly hacked",
-      "link": "https://www.theverge.com/tech/1039543/fbi-usda-hacked",
-      "date": "2026-11-21T17:42:27.000Z",
-      "summary": "Friday, it was reported that both the US Department of Agriculture (USDA) and the FBI were hacked. In reporting on the FBI hack, CNN noted that this is the second such attack on the agency in the last few months, this time targeting the National Crime Information Center (NCIC), which federal, state, and local law enforcement use to share information, including warrants and missing persons. President Donald Trump later confirmed the hack in an interview with Fox News. NBC first reported the USDA hack on Friday. According to Reuters: While the payments ​database is the known extent ​of the intrusion so far, the former ‌officials ⁠warned that … Read the full story at The Verge.",
-      "category": "General Technology",
-      "matchedCategories": [],
-      "dateValid": true,
-      "score": 36,
-      "scoreBreakdown": {
-        "relevance": 5,
-        "interest": 6,
         "technical": 2,
-        "storytelling": 2,
-        "freshness": 14,
+        "storytelling": 4,
+        "freshness": 9,
         "specificity": 7
       },
-      "angle": "Explain the idea, why it matters, and how it could affect the future.",
+      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
       "coverage": {
         "status": "not_checked",
         "publisherCount": 0,
@@ -1517,17 +1076,17 @@
       },
       "recommendation": {
         "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
+        "audience": "Business and technology audience",
+        "format": "Company story / Documentary",
         "warnings": []
       }
     },
     {
       "source": "MIT Technology Review",
-      "title": "The most misunderstood graph in AI just got a major update",
-      "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-      "date": "2026-11-20T18:15:15.000Z",
-      "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to the organization’s time horizon plot, which was widely…",
+      "title": "How data centers are driving a US natural-gas boom",
+      "link": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
+      "date": "2026-11-25T17:00:00.000Z",
+      "summary": "In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost count of how many times he’s already been proved right. Sure, it’s technically possible to meet the world’s rising electricity demand with other power sources, including renewables like…",
       "category": "General Technology",
       "matchedCategories": [],
       "dateValid": true,
@@ -1537,73 +1096,7 @@
         "interest": 6,
         "technical": 4,
         "storytelling": 2,
-        "freshness": 12,
-        "specificity": 7
-      },
-      "angle": "Explain the idea, why it matters, and how it could affect the future.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": []
-      }
-    },
-    {
-      "source": "TechCrunch",
-      "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
-      "link": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-      "date": "2026-11-20T19:32:08.000Z",
-      "summary": "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competing human solution, too.",
-      "category": "General Technology",
-      "matchedCategories": [],
-      "dateValid": true,
-      "score": 35,
-      "scoreBreakdown": {
-        "relevance": 5,
-        "interest": 4,
-        "technical": 4,
-        "storytelling": 2,
-        "freshness": 13,
-        "specificity": 7
-      },
-      "angle": "Explain the idea, why it matters, and how it could affect the future.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": []
-      }
-    },
-    {
-      "source": "MIT Technology Review",
-      "title": "Hydropower hit record lows in the US Southwest this summer",
-      "link": "https://www.technologyreview.com/2026/11/17/1148742/hydropower-drought-colorado-river/",
-      "date": "2026-11-17T17:52:10.000Z",
-      "summary": "The US Southwest generated 28% less electricity via hydropower between April and August than the 10-year average, according to new data from the US Energy Information Administration. Most hydropower plants in the US rely on dams to hold back water, creating reservoirs. The water can be released through turbines, generating electricity on demand. But an…",
-      "category": "General Technology",
-      "matchedCategories": [],
-      "dateValid": true,
-      "score": 35,
-      "scoreBreakdown": {
-        "relevance": 5,
-        "interest": 8,
-        "technical": 2,
-        "storytelling": 2,
-        "freshness": 8,
+        "freshness": 9,
         "specificity": 10
       },
       "angle": "Explain the idea, why it matters, and how it could affect the future.",
@@ -1623,58 +1116,23 @@
     },
     {
       "source": "TechCrunch",
-      "title": "Alaska, your next governor is a Wikipedia nerd",
-      "link": "https://techcrunch.com/2026/11/21/alaska-your-next-governor-is-a-wikipedia-nerd/",
-      "date": "2026-11-21T15:18:29.000Z",
-      "summary": "Jonathan Kreiss-Tomkins, Alaska's governor-elect, has made more than 13,000 WIkipedia edits.",
-      "category": "General Technology",
-      "matchedCategories": [],
-      "dateValid": true,
-      "score": 34,
-      "scoreBreakdown": {
-        "relevance": 5,
-        "interest": 4,
-        "technical": 2,
-        "storytelling": 2,
-        "freshness": 14,
-        "specificity": 7
-      },
-      "angle": "Explain the idea, why it matters, and how it could affect the future.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": [
-          "The available summary is short. Read the original article."
-        ]
-      }
-    },
-    {
-      "source": "TechCrunch",
-      "title": "Behind Jensen Huang’s exit, questions about a management style reportedly built on fear",
-      "link": "https://techcrunch.com/2026/11/20/behind-jensen-huangs-exit-questions-about-a-management-style-reportedly-built-on-fear/",
-      "date": "2026-11-20T13:25:00.000Z",
-      "summary": "Elon Musk may have been overstating it when he said Nvidia’s employees “love” the ousted Jensen Huang.",
+      "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
+      "link": "https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/",
+      "date": "2026-11-25T19:54:32.000Z",
+      "summary": "The Tesla Cybertruck was the fastest-selling used truck last month, averaging just 39.1 days on the market compared to 65.5 days for trucks overall.",
       "category": "Business Stories",
       "matchedCategories": [
         "Business Stories"
       ],
       "dateValid": true,
-      "score": 34,
+      "score": 35,
       "scoreBreakdown": {
         "relevance": 10,
         "interest": 4,
         "technical": 2,
         "storytelling": 2,
-        "freshness": 12,
-        "specificity": 4
+        "freshness": 10,
+        "specificity": 7
       },
       "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
       "coverage": {
@@ -1692,21 +1150,21 @@
       }
     },
     {
-      "source": "The Verge",
-      "title": "The UN fails to agree on rules regulating ‘killer robots’",
-      "link": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-      "date": "2026-11-21T20:03:37.000Z",
-      "summary": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called \"killer robots.\" Eventually, representatives left the meetings agreeing to \"start discussing options\" after a largely fruitless week of negotiations. According to NPR: Before the negotiations got underway, the International Committee of the Red Cross, the guardian of the Geneva Conventions, said it was urgent for legally binding rules to be drafted within a year. That call was backed by the U.N. secretary-general and by Pope Leo. The compromise reached was that countries would inste … Read the full story at The Verge.",
+      "source": "Ars Technica",
+      "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
+      "link": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
+      "date": "2026-11-26T18:00:29.000Z",
+      "summary": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
       "category": "General Technology",
       "matchedCategories": [],
       "dateValid": true,
-      "score": 34,
+      "score": 35,
       "scoreBreakdown": {
         "relevance": 5,
-        "interest": 4,
+        "interest": 8,
         "technical": 2,
         "storytelling": 2,
-        "freshness": 14,
+        "freshness": 11,
         "specificity": 7
       },
       "angle": "Explain the idea, why it matters, and how it could affect the future.",
@@ -1721,161 +1179,25 @@
         "priority": "Low",
         "audience": "General technology audience",
         "format": "Explainer / Analysis",
-        "warnings": []
+        "warnings": [
+          "The available summary is short. Read the original article."
+        ]
       }
     },
     {
       "source": "BBC Technology",
-      "title": "Can AI really help spot Black Friday deals? We put it to the test",
-      "link": "https://www.bbc.co.uk/news/articles/cw8dv4jmnle2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-21T00:06:11.000Z",
-      "summary": "We put four AI models to the test to see if they could save us money on a new TV.",
+      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T01:30:50.000Z",
+      "summary": "With an official PC version potentially still months away, fans are getting impatient.",
       "category": "General Technology",
       "matchedCategories": [],
       "dateValid": true,
-      "score": 34,
-      "scoreBreakdown": {
-        "relevance": 5,
-        "interest": 6,
-        "technical": 4,
-        "storytelling": 2,
-        "freshness": 13,
-        "specificity": 4
-      },
-      "angle": "Explain the idea, why it matters, and how it could affect the future.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": [
-          "The available summary is short. Read the original article."
-        ]
-      }
-    },
-    {
-      "source": "TechCrunch",
-      "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-      "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-      "date": "2026-11-21T21:37:10.000Z",
-      "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-      "category": "General Technology",
-      "matchedCategories": [],
-      "dateValid": true,
-      "score": 33,
+      "score": 35,
       "scoreBreakdown": {
         "relevance": 5,
         "interest": 4,
         "technical": 4,
-        "storytelling": 2,
-        "freshness": 14,
-        "specificity": 4
-      },
-      "angle": "Explain the idea, why it matters, and how it could affect the future.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": [
-          "The available summary is short. Read the original article."
-        ]
-      }
-    },
-    {
-      "source": "TechCrunch",
-      "title": "Here are the top AI agents that can live in your text messages",
-      "link": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-      "date": "2026-11-21T17:00:00.000Z",
-      "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-      "category": "General Technology",
-      "matchedCategories": [],
-      "dateValid": true,
-      "score": 33,
-      "scoreBreakdown": {
-        "relevance": 5,
-        "interest": 4,
-        "technical": 4,
-        "storytelling": 2,
-        "freshness": 14,
-        "specificity": 4
-      },
-      "angle": "Explain the idea, why it matters, and how it could affect the future.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": []
-      }
-    },
-    {
-      "source": "Ars Technica",
-      "title": "“Race realism” isn’t realistic—and it isn’t good science",
-      "link": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science/",
-      "date": "2026-11-21T12:01:13.000Z",
-      "summary": "Modern genetics does not support claims of innate racial differences in intelligence.",
-      "category": "General Technology",
-      "matchedCategories": [],
-      "dateValid": true,
-      "score": 33,
-      "scoreBreakdown": {
-        "relevance": 5,
-        "interest": 4,
-        "technical": 4,
-        "storytelling": 2,
-        "freshness": 14,
-        "specificity": 4
-      },
-      "angle": "Explain the idea, why it matters, and how it could affect the future.",
-      "coverage": {
-        "status": "not_checked",
-        "publisherCount": 0,
-        "publishers": [],
-        "reports": [],
-        "note": "Coverage was not searched for this article."
-      },
-      "recommendation": {
-        "priority": "Low",
-        "audience": "General technology audience",
-        "format": "Explainer / Analysis",
-        "warnings": [
-          "The available summary is short. Read the original article."
-        ]
-      }
-    },
-    {
-      "source": "Ars Technica",
-      "title": "Army delays detonating \"catastrophically hazardous\" lead azide amid fear, anger",
-      "link": "https://arstechnica.com/science/2026/11/outrage-questions-swirl-as-army-delays-blowing-up-stockpile-of-toxic-lead-azide/",
-      "date": "2026-11-20T19:21:50.000Z",
-      "summary": "Modeling predicts plume of neurotoxic lead could reach up to 100 miles away.",
-      "category": "General Technology",
-      "matchedCategories": [],
-      "dateValid": true,
-      "score": 33,
-      "scoreBreakdown": {
-        "relevance": 5,
-        "interest": 4,
-        "technical": 2,
         "storytelling": 2,
         "freshness": 13,
         "specificity": 7
@@ -1898,11 +1220,219 @@
       }
     },
     {
+      "source": "BBC Technology",
+      "title": "Asia made a big AI bet on Nvidia. What happens now?",
+      "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-26T23:08:12.000Z",
+      "summary": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
+      "category": "Business Stories",
+      "matchedCategories": [
+        "Business Stories"
+      ],
+      "dateValid": true,
+      "score": 35,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 4,
+        "technical": 4,
+        "storytelling": 2,
+        "freshness": 11,
+        "specificity": 4
+      },
+      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "Business and technology audience",
+        "format": "Company story / Documentary",
+        "warnings": [
+          "The available summary is short. Read the original article."
+        ]
+      }
+    },
+    {
+      "source": "BBC Technology",
+      "title": "Helpful but awkward: My week with Meta's Muse ahead of its UK launch",
+      "link": "https://www.bbc.co.uk/news/articles/c9gkld2l38y6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-24T09:33:00.000Z",
+      "summary": "Meta wants Muse to do for AI what WhatsApp did for messaging - here's what the BBC's technology editor found when she used it.",
+      "category": "AI & Technology",
+      "matchedCategories": [
+        "AI & Technology"
+      ],
+      "dateValid": true,
+      "score": 35,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 6,
+        "technical": 6,
+        "storytelling": 2,
+        "freshness": 7,
+        "specificity": 4
+      },
+      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": []
+      }
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "Data centers are getting their own natural gas power plants",
+      "link": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
+      "date": "2026-11-24T11:00:00.000Z",
+      "summary": "One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid—a wait that could last as long as a decade. Some developers aren’t willing to wait and are instead opting to build their own off-grid, or behind-the-meter, gas power plants to fuel the AI boom. xAI’s…",
+      "category": "AI & Technology",
+      "matchedCategories": [
+        "AI & Technology"
+      ],
+      "dateValid": true,
+      "score": 35,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 4,
+        "technical": 4,
+        "storytelling": 2,
+        "freshness": 8,
+        "specificity": 7
+      },
+      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": []
+      }
+    },
+    {
       "source": "Ars Technica",
-      "title": "Amazon fights the Delivery Protection Act with homepage banner, in-app pop-up",
-      "link": "https://arstechnica.com/tech-policy/2026/11/amazon-takes-its-fight-against-nyc-delivery-bill-to-shoppers-with-in-app-pop-up/",
-      "date": "2026-11-19T22:16:37.000Z",
-      "summary": "Amazon now uses its shopping platform for political purposes.",
+      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+      "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+      "date": "2026-11-28T12:00:20.000Z",
+      "summary": "Kindles are getting costlier faster than they're getting better.",
+      "category": "General Technology",
+      "matchedCategories": [],
+      "dateValid": true,
+      "score": 34,
+      "scoreBreakdown": {
+        "relevance": 5,
+        "interest": 4,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 14,
+        "specificity": 7
+      },
+      "angle": "Explain the idea, why it matters, and how it could affect the future.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": [
+          "The available summary is short. Read the original article."
+        ]
+      }
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "AI is straining America’s open records systems",
+      "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "date": "2026-11-25T10:00:00.000Z",
+      "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he…",
+      "category": "General Technology",
+      "matchedCategories": [],
+      "dateValid": true,
+      "score": 34,
+      "scoreBreakdown": {
+        "relevance": 5,
+        "interest": 4,
+        "technical": 4,
+        "storytelling": 2,
+        "freshness": 9,
+        "specificity": 10
+      },
+      "angle": "Explain the idea, why it matters, and how it could affect the future.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": []
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "link": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "date": "2026-11-28T16:43:39.000Z",
+      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+      "category": "General Technology",
+      "matchedCategories": [],
+      "dateValid": true,
+      "score": 33,
+      "scoreBreakdown": {
+        "relevance": 5,
+        "interest": 6,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 14,
+        "specificity": 4
+      },
+      "angle": "Explain the idea, why it matters, and how it could affect the future.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": []
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Is Alice Huang a spy or not?",
+      "link": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
+      "date": "2026-11-26T20:00:00.000Z",
+      "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
       "category": "Business Stories",
       "matchedCategories": [
         "Business Stories"
@@ -1929,6 +1459,251 @@
         "priority": "Low",
         "audience": "Business and technology audience",
         "format": "Company story / Documentary",
+        "warnings": []
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "A month with the iPhone Duo has changed how I use my phone",
+      "link": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
+      "date": "2026-11-26T17:00:00.000Z",
+      "summary": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
+      "category": "Business Stories",
+      "matchedCategories": [
+        "Business Stories"
+      ],
+      "dateValid": true,
+      "score": 33,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 4,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 11,
+        "specificity": 4
+      },
+      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "Business and technology audience",
+        "format": "Company story / Documentary",
+        "warnings": []
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
+      "link": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+      "date": "2026-11-25T22:44:32.000Z",
+      "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
+      "category": "Business Stories",
+      "matchedCategories": [
+        "Business Stories"
+      ],
+      "dateValid": true,
+      "score": 32,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 4,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 10,
+        "specificity": 4
+      },
+      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "Business and technology audience",
+        "format": "Company story / Documentary",
+        "warnings": [
+          "The available summary is short. Read the original article."
+        ]
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "date": "2026-11-25T20:03:27.000Z",
+      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
+      "category": "AI & Technology",
+      "matchedCategories": [
+        "AI & Technology"
+      ],
+      "dateValid": true,
+      "score": 32,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 4,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 10,
+        "specificity": 4
+      },
+      "angle": "Explain how the technology works, its capabilities, limitations, and future impact.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": []
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
+      "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
+      "date": "2026-11-25T19:54:57.000Z",
+      "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
+      "category": "Business Stories",
+      "matchedCategories": [
+        "Business Stories"
+      ],
+      "dateValid": true,
+      "score": 32,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 4,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 10,
+        "specificity": 4
+      },
+      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "Business and technology audience",
+        "format": "Company story / Documentary",
+        "warnings": []
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Intel faced a choice: Give Trump 10% or face the consequences",
+      "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
+      "date": "2026-11-27T12:05:01.000Z",
+      "summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
+      "category": "General Technology",
+      "matchedCategories": [],
+      "dateValid": true,
+      "score": 32,
+      "scoreBreakdown": {
+        "relevance": 5,
+        "interest": 4,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 12,
+        "specificity": 7
+      },
+      "angle": "Explain the idea, why it matters, and how it could affect the future.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": [
+          "The available summary is short. Read the original article."
+        ]
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026",
+      "link": "https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/",
+      "date": "2026-11-27T11:30:04.000Z",
+      "summary": "We polled the Ars staff about their favorite pickups this year; here's the list.",
+      "category": "General Technology",
+      "matchedCategories": [],
+      "dateValid": true,
+      "score": 32,
+      "scoreBreakdown": {
+        "relevance": 5,
+        "interest": 4,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 12,
+        "specificity": 7
+      },
+      "angle": "Explain the idea, why it matters, and how it could affect the future.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": [
+          "The available summary is short. Read the original article."
+        ]
+      }
+    },
+    {
+      "source": "Ars Technica",
+      "title": "Volvo's big batteries: We drive its updated 2028 plug-in hybrids",
+      "link": "https://arstechnica.com/cars/2026/11/volvos-big-batteries-we-drive-its-updated-2028-plug-in-hybrids/",
+      "date": "2026-11-27T08:00:53.000Z",
+      "summary": "There’s just one thing we still don’t know: How much will they cost?",
+      "category": "General Technology",
+      "matchedCategories": [],
+      "dateValid": true,
+      "score": 32,
+      "scoreBreakdown": {
+        "relevance": 5,
+        "interest": 4,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 12,
+        "specificity": 7
+      },
+      "angle": "Explain the idea, why it matters, and how it could affect the future.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
         "warnings": [
           "The available summary is short. Read the original article."
         ]
@@ -1936,17 +1711,120 @@
     },
     {
       "source": "BBC Technology",
-      "title": "UK joins in GTA 6 frenzy as game becomes available worldwide",
-      "link": "https://www.bbc.co.uk/news/articles/c6z74ep2n17zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-19T12:26:39.000Z",
-      "summary": "The game, which was in development for 13 years, is set become one of the world's most popular entertainment products ever.",
+      "title": "Faisal Islam: Fears over the AI boom haven't gone away",
+      "link": "https://www.bbc.co.uk/news/articles/c6894evgpel5o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-24T18:21:43.000Z",
+      "summary": "There were legitimate fears before Huang's abrupt exit from Nvidia - and his return won't fix it",
+      "category": "Business Stories",
+      "matchedCategories": [
+        "Business Stories"
+      ],
+      "dateValid": true,
+      "score": 32,
+      "scoreBreakdown": {
+        "relevance": 10,
+        "interest": 4,
+        "technical": 4,
+        "storytelling": 2,
+        "freshness": 8,
+        "specificity": 4
+      },
+      "angle": "Tell the company's story: its rise, strategy, rivals, decisions, and challenges.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "Business and technology audience",
+        "format": "Company story / Documentary",
+        "warnings": [
+          "The available summary is short. Read the original article."
+        ]
+      }
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "How cutting-edge prosthetics can help probe the human mind",
+      "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
+      "date": "2026-11-27T10:00:00.000Z",
+      "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s also taking…",
       "category": "General Technology",
       "matchedCategories": [],
       "dateValid": true,
-      "score": 33,
+      "score": 32,
+      "scoreBreakdown": {
+        "relevance": 5,
+        "interest": 4,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 12,
+        "specificity": 7
+      },
+      "angle": "Explain the idea, why it matters, and how it could affect the future.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": []
+      }
+    },
+    {
+      "source": "MIT Technology Review",
+      "title": "The next generation of bionic hands is here—and they can feel",
+      "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
+      "date": "2026-11-26T09:59:00.000Z",
+      "summary": "Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects…",
+      "category": "General Technology",
+      "matchedCategories": [],
+      "dateValid": true,
+      "score": 32,
       "scoreBreakdown": {
         "relevance": 5,
         "interest": 6,
+        "technical": 2,
+        "storytelling": 2,
+        "freshness": 10,
+        "specificity": 7
+      },
+      "angle": "Explain the idea, why it matters, and how it could affect the future.",
+      "coverage": {
+        "status": "not_checked",
+        "publisherCount": 0,
+        "publishers": [],
+        "reports": [],
+        "note": "Coverage was not searched for this article."
+      },
+      "recommendation": {
+        "priority": "Low",
+        "audience": "General technology audience",
+        "format": "Explainer / Analysis",
+        "warnings": []
+      }
+    },
+    {
+      "source": "TechCrunch",
+      "title": "X finally gets parental controls after 20 years",
+      "link": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
+      "date": "2026-11-26T19:31:50.000Z",
+      "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
+      "category": "General Technology",
+      "matchedCategories": [],
+      "dateValid": true,
+      "score": 31,
+      "scoreBreakdown": {
+        "relevance": 5,
+        "interest": 4,
         "technical": 2,
         "storytelling": 2,
         "freshness": 11,
