@@ -1,19 +1,69 @@
 {
   "meta": {
-    "generatedAt": "2026-11-29T11:13:57.635Z",
+    "generatedAt": "2026-12-06T10:44:52.382Z",
     "total": 50,
     "selected": 0,
-    "sourceDate": "2026-11-29T10:45:22.870Z"
+    "sourceDate": "2026-12-06T10:44:34.783Z"
   },
   "selected": [],
   "backlog": [
     {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "source": "TechCrunch",
-      "date": "2026-11-28T14:00:00.000Z",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "channelFit": 47,
-      "originalAutomatedScore": 43,
+      "date": "2026-12-04T00:35:52.000Z",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "channelFit": 46,
+      "originalAutomatedScore": 45,
+      "angle": "Investigate the hidden business model: where the money comes from, cost structure, competitive advantage, and strategic trade-offs.",
+      "evidenceStatus": "Primary source still needed",
+      "coverageDomains": [
+        "news.google.com"
+      ],
+      "coverageCount": 1,
+      "warnings": [
+        "Fewer than two distinct matching coverage domains; corroboration is not established.",
+        "No primary-source link identified in the automated coverage leads."
+      ],
+      "decision": "BACKLOG",
+      "scoreSignals": {
+        "economics": 0,
+        "strategy": 3,
+        "infrastructure": 1,
+        "technology": 1
+      }
+    },
+    {
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "source": "The Verge",
+      "date": "2026-12-05T16:00:00.000Z",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "channelFit": 44,
+      "originalAutomatedScore": 45,
+      "angle": "Investigate the hidden business model: where the money comes from, cost structure, competitive advantage, and strategic trade-offs.",
+      "evidenceStatus": "Primary source still needed",
+      "coverageDomains": [
+        "news.google.com"
+      ],
+      "coverageCount": 1,
+      "warnings": [
+        "Fewer than two distinct matching coverage domains; corroboration is not established.",
+        "No primary-source link identified in the automated coverage leads."
+      ],
+      "decision": "BACKLOG",
+      "scoreSignals": {
+        "economics": 0,
+        "strategy": 4,
+        "infrastructure": 0,
+        "technology": 0
+      }
+    },
+    {
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "source": "Ars Technica",
+      "date": "2026-12-04T20:37:49.000Z",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "channelFit": 43,
+      "originalAutomatedScore": 37,
       "angle": "Investigate the hidden business model: where the money comes from, cost structure, competitive advantage, and strategic trade-offs.",
       "evidenceStatus": "Primary source still needed",
       "coverageDomains": [],
@@ -28,22 +78,21 @@
         "economics": 0,
         "strategy": 4,
         "infrastructure": 0,
-        "technology": 1
+        "technology": 0
       }
     },
     {
-      "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
-      "source": "The Verge",
-      "date": "2026-11-28T17:15:00.000Z",
-      "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
-      "channelFit": 43,
-      "originalAutomatedScore": 48,
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "source": "TechCrunch",
+      "date": "2026-12-05T00:14:47.000Z",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "channelFit": 42,
+      "originalAutomatedScore": 44,
       "angle": "Investigate the hidden business model: where the money comes from, cost structure, competitive advantage, and strategic trade-offs.",
       "evidenceStatus": "Primary source still needed",
       "coverageDomains": [],
       "coverageCount": 0,
       "warnings": [
-        "Coverage search failed. No conclusion can be drawn about how widely this story is reported.",
         "Fewer than two distinct matching coverage domains; corroboration is not established.",
         "No primary-source link identified in the automated coverage leads."
       ],
@@ -56,18 +105,17 @@
       }
     },
     {
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "source": "TechCrunch",
-      "date": "2026-11-28T22:28:01.000Z",
-      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "channelFit": 40,
-      "originalAutomatedScore": 41,
+      "title": "Anthropic investor warns of 'human extinction' threat from AI",
+      "source": "BBC Technology",
+      "date": "2026-12-05T09:14:54.000Z",
+      "url": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
+      "channelFit": 41,
+      "originalAutomatedScore": 44,
       "angle": "Investigate the hidden business model: where the money comes from, cost structure, competitive advantage, and strategic trade-offs.",
       "evidenceStatus": "Primary source still needed",
       "coverageDomains": [],
       "coverageCount": 0,
       "warnings": [
-        "The available summary is short. Read the original article.",
         "Fewer than two distinct matching coverage domains; corroboration is not established.",
         "No primary-source link identified in the automated coverage leads."
       ],
@@ -80,11 +128,34 @@
       }
     },
     {
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+      "title": "Jensen Huang does not recall",
       "source": "TechCrunch",
-      "date": "2026-11-25T17:35:58.000Z",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+      "date": "2026-12-05T16:45:11.000Z",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "channelFit": 40,
+      "originalAutomatedScore": 39,
+      "angle": "Investigate the hidden business model: where the money comes from, cost structure, competitive advantage, and strategic trade-offs.",
+      "evidenceStatus": "Primary source still needed",
+      "coverageDomains": [],
+      "coverageCount": 0,
+      "warnings": [
+        "Fewer than two distinct matching coverage domains; corroboration is not established.",
+        "No primary-source link identified in the automated coverage leads."
+      ],
+      "decision": "BACKLOG",
+      "scoreSignals": {
+        "economics": 0,
+        "strategy": 3,
+        "infrastructure": 0,
+        "technology": 1
+      }
+    },
+    {
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "source": "TechCrunch",
+      "date": "2026-12-04T08:50:43.000Z",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "channelFit": 39,
       "originalAutomatedScore": 38,
       "angle": "Investigate the hidden business model: where the money comes from, cost structure, competitive advantage, and strategic trade-offs.",
       "evidenceStatus": "Primary source still needed",
@@ -97,55 +168,8 @@
       "decision": "BACKLOG",
       "scoreSignals": {
         "economics": 0,
-        "strategy": 3,
-        "infrastructure": 0,
-        "technology": 1
-      }
-    },
-    {
-      "title": "Asia made a big AI bet on Nvidia. What happens now?",
-      "source": "BBC Technology",
-      "date": "2026-11-26T23:08:12.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-      "channelFit": 39,
-      "originalAutomatedScore": 35,
-      "angle": "Investigate the hidden business model: where the money comes from, cost structure, competitive advantage, and strategic trade-offs.",
-      "evidenceStatus": "Primary source still needed",
-      "coverageDomains": [],
-      "coverageCount": 0,
-      "warnings": [
-        "The available summary is short. Read the original article.",
-        "Fewer than two distinct matching coverage domains; corroboration is not established.",
-        "No primary-source link identified in the automated coverage leads."
-      ],
-      "decision": "BACKLOG",
-      "scoreSignals": {
-        "economics": 0,
-        "strategy": 3,
-        "infrastructure": 0,
-        "technology": 1
-      }
-    },
-    {
-      "title": "Is Alice Huang a spy or not?",
-      "source": "TechCrunch",
-      "date": "2026-11-26T20:00:00.000Z",
-      "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-      "channelFit": 39,
-      "originalAutomatedScore": 33,
-      "angle": "Investigate the hidden business model: where the money comes from, cost structure, competitive advantage, and strategic trade-offs.",
-      "evidenceStatus": "Primary source still needed",
-      "coverageDomains": [],
-      "coverageCount": 0,
-      "warnings": [
-        "Fewer than two distinct matching coverage domains; corroboration is not established.",
-        "No primary-source link identified in the automated coverage leads."
-      ],
-      "decision": "BACKLOG",
-      "scoreSignals": {
-        "economics": 0,
-        "strategy": 3,
-        "infrastructure": 0,
+        "strategy": 2,
+        "infrastructure": 1,
         "technology": 1
       }
     }
