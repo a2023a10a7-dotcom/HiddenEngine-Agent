@@ -1,7 +1,7 @@
 # THE HIDDEN ENGINE
 ## Editorial Intelligence Report
 
-Date: 2026-12-06
+Date: 2026-12-13
 Articles analyzed: 50
 
 > Scores are automated editorial estimates, not facts or predictions of video performance.
@@ -18,170 +18,98 @@ Articles analyzed: 50
 
 ## TOP VIDEO OPPORTUNITIES
 
-### 1. How to train your robot, with Odyssey CEO Oliver Cameron
+### 1. The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan
 
-- **Score:** 61/100
-- **Priority:** Medium
+- **Score:** 50/100
+- **Priority:** Low
+- **Category:** AI & Technology
+- **Original source:** MIT Technology Review
+- **Publication date:** 2026-12-11T13:10:00.000Z
+- **Matching coverage publishers:** 0
+- **Suggested format:** Explainer / Analysis
+- **Target audience:** General technology audience
+
+**Score breakdown**
+- Relevance: 15/25
+- Interest: 6/20
+- Technical depth: 8/15
+- Storytelling potential: 2/15
+- Freshness: 12/15
+- Specificity: 7/10
+
+**Why it matters:** This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of…
+
+**Suggested video angle:** Explain how the technology works, its capabilities, limitations, and future impact.
+
+**Coverage search**
+- No matching coverage results available.
+
+**Research warnings**
+- Few matching coverage results found. Search for additional reporting and primary sources.
+
+**Original article:** https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/
+
+---
+
+### 2. Ledger tells Taproot users to move funds
+
+- **Score:** 48/100
+- **Priority:** Low
 - **Category:** Business Stories
 - **Original source:** The Verge
-- **Publication date:** 2026-12-05T15:00:00.000Z
-- **Matching coverage publishers:** 1
+- **Publication date:** 2026-12-12T17:20:14.000Z
+- **Matching coverage publishers:** 2
 - **Suggested format:** Company story / Documentary
 - **Target audience:** Business and technology audience
 
 **Score breakdown**
-- Relevance: 15/25
-- Interest: 8/20
-- Technical depth: 8/15
+- Relevance: 10/25
+- Interest: 6/20
+- Technical depth: 2/15
 - Storytelling potential: 6/15
 - Freshness: 14/15
 - Specificity: 10/10
 
-**Why it matters:** We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing. After our talk, a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video data he wanted at a rate of $100 per hour of video, which apparently is quite high. It was a remarkable scene. Of course, I also had a lot of questions about what it might mean to build robots like this. There’s the obvious Terminator scenario, but also more prosaic safety and alignment concer
+**Why it matters:** Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account as potentially at risk and move your funds today. Your secret recovery phrase is not affected. Galaxy Research identified the flaw and estimated that around 1,200 BTC was potentially left vulnerable. This followed users reporting online that their accounts had been drained. Galaxy said that it had identified 22 Taproot addresses … Read the full story at The Verge.
 
 **Suggested video angle:** Tell the company's story: its rise, strategy, rivals, decisions, and challenges.
 
 **Coverage search**
-- The Verge: How to train your robot, with Odyssey CEO Oliver Cameron — https://news.google.com/rss/articles/CBMivgFBVV95cUxOU2pHWmVMeXJfeVNrWVZweUNpUEJQNGI1ZUd3WlhOMmdZSXd4Szl4SUk3a1RpMDlYOXlYZzVzZ25wcWM1TENBaHl6Q3FZaXVIQ0FCQ0dSUjdtdWV1VU4tajhtU0EwVXpsWGVsM2lnNEJkYTNSaEIyb0J3Rkt2a0JYc1dPNzZtVnl2dFhBR0pQcmExYllSNU9lM0RwM3pCRzdMNFN3cW9qdlJ6LUVzczRyYmlRT2R2ckxjRHR5dWJ3?oc=5
-
-Distinct publisher identifiers: 1
-Note: Distinct publisher identifiers found; independence and factual accuracy are not verified.
-
-**Research warnings**
-- Few matching coverage results found. Search for additional reporting and primary sources.
-
-**Original article:** https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
-
----
-
-### 2. Chamberlain is giving itself a permanent license to your data and may use it to train AI
-
-- **Score:** 59/100
-- **Priority:** Medium
-- **Category:** AI & Technology
-- **Original source:** The Verge
-- **Publication date:** 2026-12-04T23:32:35.000Z
-- **Matching coverage publishers:** 1
-- **Suggested format:** Explainer / Analysis
-- **Target audience:** General technology audience
-
-**Score breakdown**
-- Relevance: 20/25
-- Interest: 8/20
-- Technical depth: 4/15
-- Storytelling potential: 4/15
-- Freshness: 13/15
-- Specificity: 10/10
-
-**Why it matters:** Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to seemingly give itself full, unfettered, permanent access to any data - including video - that its MyQ smart home devices touch. What's more, the document suggests that Chamberlain will begin using your video to train AI, and that it will launch a new feature that "uses AI and machine learning to attempt to recognize patterns … Read the full story at The Verge.
-
-**Suggested video angle:** Explain how the technology works, its capabilities, limitations, and future impact.
-
-**Coverage search**
-- The Verge: Chamberlain is giving itself a permanent license to your data and may use it to train AI — https://news.google.com/rss/articles/CBMitAFBVV95cUxQTlVOaEs5eTZITFBJRklqTmtYcW5kbWtHdFA1S3F1Y0U0Q3I2WjdyaVctQUhBbmVsdWp3U2R6ZE51bUx1VGhKbTJjN0lVcy1LUVVtb2FkZGRWZWI5SlJGZDdFUG1JUkFneXpGWVVZd3kzNDJlemg5aUlGYTNoV05LTFpUa2l1Q2laNnYxbW1FOVYxelVZNWRwQUdqRncxem0tYzlzejljRWlxaVI2YkVwVnRzdFY?oc=5
-
-Distinct publisher identifiers: 1
-Note: Distinct publisher identifiers found; independence and factual accuracy are not verified.
-
-**Research warnings**
-- Few matching coverage results found. Search for additional reporting and primary sources.
-
-**Original article:** https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
-
----
-
-### 3. The Download: Nvidia’s chip smuggling admission and the noise hurting animals
-
-- **Score:** 52/100
-- **Priority:** Low
-- **Category:** AI & Technology
-- **Original source:** MIT Technology Review
-- **Publication date:** 2026-12-02T13:10:00.000Z
-- **Matching coverage publishers:** 0
-- **Suggested format:** Explainer / Analysis
-- **Target audience:** General technology audience
-
-**Score breakdown**
-- Relevance: 20/25
-- Interest: 8/20
-- Technical depth: 6/15
-- Storytelling potential: 2/15
-- Freshness: 9/15
-- Specificity: 7/10
-
-**Why it matters:** This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…
-
-**Suggested video angle:** Explain how the technology works, its capabilities, limitations, and future impact.
-
-**Coverage search**
-- No matching coverage results available.
-
-**Research warnings**
-- Few matching coverage results found. Search for additional reporting and primary sources.
-
-**Original article:** https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/
-
----
-
-### 4. Jensen Huang says AI chips were smuggled into China in bruising Senate hearing
-
-- **Score:** 48/100
-- **Priority:** Low
-- **Category:** Politics & Geopolitics
-- **Original source:** BBC Technology
-- **Publication date:** 2026-12-04T12:41:08.000Z
-- **Matching coverage publishers:** 2
-- **Suggested format:** Explainer / Analysis
-- **Target audience:** General technology audience
-
-**Score breakdown**
-- Relevance: 20/25
-- Interest: 4/20
-- Technical depth: 6/15
-- Storytelling potential: 2/15
-- Freshness: 12/15
-- Specificity: 4/10
-
-**Why it matters:** The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.
-
-**Suggested video angle:** Explain the strategic interests, competing sides, and technological consequences.
-
-**Coverage search**
-- BBC: Nvidia's Huang says chips were smuggled to China in Senate committee grilling — https://news.google.com/rss/articles/CBMiW0FVX3lxTE00NzBTaUZYVzhiT2tCWFlRck9QUDNDRWh5OEt6X1hrWktBSU4yQmpEQ2V3MWF2SUhKalNKb0stRHNyQUNtbTNBbXZyaE1rbGZEaUpPb0oyVFEtZjg?oc=5
-- Nepal Samaj: Jensen Huang says AI chips were smuggled into China in bruising Senate hearing — https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUmtUWXhuXzBEaDBoaFkxWkMwUDdWeC1ySzFUU0pEWkU2LWxFaDJnRmh0dFN4Q29MSWlCb3BMdG1lTG9FdkExSUVhQmtFR0Z1cnZoMEdYdENZc2VCcUctMXItSG02bGgtNG9TazNabC1DYzRCLS1pajRmQ3k2M19rR2kxS21mRDcxS195X1lyM0g2MzBIQjEtTnFfY3pfR0tIdE10TDJSM1M?oc=5
+- The Verge: Ledger tells Taproot users to move funds — https://news.google.com/rss/articles/CBMihAFBVV95cUxPU21waGdSUldVOHRkc2pSY090YWxYVlRTdXl0bnoxdENhUEFYbnI5dUc4aDhpREpCVG5rSUx0TkpWQ21Hd0QzZ1JWdVpoOFEzSHpWOXdKZzM1bnJGR1BaaDZYcEx4Y1M2Y2FIRGVsVlJUUHdTZzFiR1VaN1hfc1IyMHhncHk?oc=5
+- Business Upturn: Ledger tells Taproot users to move funds today after confirming a signing flaw — https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb0FCNUdSelFCeGJmQ205bFFLVlNXbjh4OWVMdzA5ZWpBRnY3c1pJQ253bm9pYWVObFA1dDVlLTZiN1psZG5oWks5R1hJUlF4enN5YWRHZTJDcUxhTjZUSVMwMFBoRk1jdG42a2hUUUUwMTgxdFF3a3ZJTGZlOWdtMW83WkJFNjQxLWJxT3dwMHdzbTJXbTNkdnpNRmI4SGxVa2E3b3JjempsSVFMeExOVkZtdmdSdmZV?oc=5
 
 Distinct publisher identifiers: 2
 Note: Distinct publisher identifiers found; independence and factual accuracy are not verified.
 
-**Original article:** https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss
+**Original article:** https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds
 
 ---
 
-### 5. Here’s how AI is hijacking the drug industry from the inside
+### 3. Boys Noize on his tech obsessions and investing in yourself
 
 - **Score:** 48/100
 - **Priority:** Low
-- **Category:** AI & Technology
-- **Original source:** MIT Technology Review
-- **Publication date:** 2026-12-04T10:00:00.000Z
+- **Category:** Business Stories
+- **Original source:** The Verge
+- **Publication date:** 2026-12-12T16:00:00.000Z
 - **Matching coverage publishers:** 1
-- **Suggested format:** Explainer / Analysis
-- **Target audience:** General technology audience
+- **Suggested format:** Company story / Documentary
+- **Target audience:** Business and technology audience
 
 **Score breakdown**
-- Relevance: 15/25
-- Interest: 6/20
-- Technical depth: 4/15
+- Relevance: 10/25
+- Interest: 8/20
+- Technical depth: 2/15
 - Storytelling potential: 4/15
-- Freshness: 12/15
-- Specificity: 7/10
+- Freshness: 14/15
+- Specificity: 10/10
 
-**Why it matters:** In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…
+**Why it matters:** Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now he's out on the road, touring the world, and hitting the festival circuit. We wanted to know where Alex retreats to online when he needs to unwind, what tool he can't live without, and what he thinks is worth spending money on. Alex gave a number of surprising and thoughtful answers. He also took us on a little trip down memory lane and talked about CamelPhat, a beloved effect plug-in discontinued in 2015 after the company Cam … Read the full story at The Verge.
 
-**Suggested video angle:** Explain how the technology works, its capabilities, limitations, and future impact.
+**Suggested video angle:** Tell the company's story: its rise, strategy, rivals, decisions, and challenges.
 
 **Coverage search**
-- MIT Technology Review: Here’s how AI is hijacking the drug industry from the inside — https://news.google.com/rss/articles/CBMisgFBVV95cUxNMkZ2VkhxWlhRbkxrUjV4MlR4dFltVG44ZUh4aS1FSEFpNlJDanlnUjhxSEdnQVZ3ajczVThvRVUwOFBWRThNWTlRdnotcnV4ODN0YXA3bnVQdXhFRXJWd3d4dVRITzU4SHlDc3VIRDlfWDU1RTFNeHlfSG9vdXZZVHdoN1h1UjVoUUpPY1QxemJMekxsUGFKQnowQWdGWDN6Y1l6UHRoSW1vRzM3SVNjV2lB0gG3AUFVX3lxTE1mdnh5cWROT0lEV0RISXE4bUlQUW1CN2RWU2RDRjRpeWtCc3V0UVN1Ty0tS2RGWWRBb0RvRFNPd09CYThxNUxYZzhpREkzYUJwM3Q1OEM0eUNUZVhsRkYySTAzcVYyc2RDS2pKc1pwYmJYaU0xTU1Xc0tRNDNXVjBjQ2luemNmdU1rTGZuSVM4eFRqNkNmdnRCdzh3RGNQNkRIRmJla1BFajJpSWprMzU1SEF6ZU54dw?oc=5
+- The Verge: Boys Noize on his tech obsessions and investing in yourself — https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjV2TE5hSTJKZmp0MkJnR2Q1TjJmTzRnSzhnRTBid0p2aUlnNGQzVHZqbl9Dd1FmRkJRQkV0REMtNkkybWk0LVJmaTl1dE92bzZwNGJEVlNQeXJBMGR0Z205aExwMGNJWk9UTzBTYTMzcG84NER2RlM3RWlXN0pwbkNhTUFnUVZ4WGlnelJoSDhwNWh2UEl3?oc=5
 
 Distinct publisher identifiers: 1
 Note: Distinct publisher identifiers found; independence and factual accuracy are not verified.
@@ -189,86 +117,54 @@ Note: Distinct publisher identifiers found; independence and factual accuracy ar
 **Research warnings**
 - Few matching coverage results found. Search for additional reporting and primary sources.
 
-**Original article:** https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/
+**Original article:** https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire
 
 ---
 
-### 6. Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate
+### 4. Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales
 
-- **Score:** 45/100
+- **Score:** 48/100
 - **Priority:** Low
-- **Category:** Business Stories
-- **Original source:** TechCrunch
-- **Publication date:** 2026-12-04T00:35:52.000Z
-- **Matching coverage publishers:** 4
-- **Suggested format:** Company story / Documentary
-- **Target audience:** Business and technology audience
+- **Category:** Politics & Geopolitics
+- **Original source:** BBC Technology
+- **Publication date:** 2026-12-11T11:15:53.000Z
+- **Matching coverage publishers:** 1
+- **Suggested format:** Explainer / Analysis
+- **Target audience:** General technology audience
 
 **Score breakdown**
 - Relevance: 20/25
 - Interest: 4/20
-- Technical depth: 4/15
+- Technical depth: 6/15
 - Storytelling potential: 2/15
-- Freshness: 11/15
+- Freshness: 12/15
 - Specificity: 4/10
 
-**Why it matters:** Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.
+**Why it matters:** Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.
 
-**Suggested video angle:** Tell the company's story: its rise, strategy, rivals, decisions, and challenges.
+**Suggested video angle:** Explain the strategic interests, competing sides, and technological consequences.
 
 **Coverage search**
-- TechCrunch: Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate — https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1lRbnA3azhUOEdfZ3ZjMzE3QVBsV055djVteGItZmpWQmlPRmpfb0N5TmhwUU80N1NRQ3VqVmFxTHhWZXB2cHhYUklBZTdtUXg4b0k3ek9YN2h6My1sU3hiZ1IyUXJhOUNNeC1nQ0QzbmFSQkRmSy1xR0dXYVltR0pOdDdNM0U1VUZrREN6dk5MbjVRNTV2a2VZdHBqWTBlMFEw?oc=5
-- CBS News: Nvidia faces even more heat after Jensen Huang's rocky Senate hearing, experts say — https://news.google.com/rss/articles/CBMihwFBVV95cUxOZDhsb1hlNlozRURNbzhYVnFfUGtlNVlzczR6MjRJb2RCajduRG5FRkpkN3pDbjZFWDJUbXliUlIybVRXelM4dmJ2TkRWbUhYSTlSRGtIOXZ3UmNKa0dJcmtRUF8yQ0dFZWxiNzBUeGNvY3Z1c1pTTldTV2puUXlJYy00dE9xSm8?oc=5
-- The Independent: Trump leaves Jensen Huang’s fate to Senate after Nvidia CEO’s devastating hearing: ‘Hope he’s gonna be OK’ — https://news.google.com/rss/articles/CBMisAFBVV95cUxOVV9vRW9xanZoTWF1aHJFRmpoaER0X1R0Vm5JWUxnM1pXOFNPWjhhQzNuVmUtejA1Q09kT3RfZlhwYzY3V2RYTlhhTUg4WWg1RG5WXzRwR0NsQ3pfdU9xVEdZMFBUaXc0M0VlQ0JrUE1TYWU2TnZtUzJqYjIyZW9oTWpCNTRVSVZ5OWlRSE1HeUJBOUxpTGxXdnphSjJLVlpXeWIyeGJsYjl5eHVxQW1sRQ?oc=5
-- TechCrunch: Trump says ex-Nvidia CEO Jensen Huang's affair with an alleged Chinese spy did not threaten national security — https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM3RNaUc3ZkdPV2lSNlVVVHN1aWNaazA3bS1DcnRScGpLemY1VFRKV1RwR3FfZVgyVTB6Y09YSmFmMXkzVVRpVm5DZnFlS2NQcGFVaDZ1cFlGVXg1ckxwby1oSmxkN0Y2RVViR0hZRTEwUGJJVjlUX21fSDlESVRWUmk4dGJ0Y2pxNjhVdjFxT3Z4aktTd1hxQmd3dk1BcTRjenpfckpYeWJrS0daZGVzLWJmcXcyZUswNXRBMDNiNFdWRW9PMGR2Umh6OXVzYUtRTUZFWmFzNjBvQVE?oc=5
-- TechCrunch: Nvidia’s Jensen Huang resigns, chipmaker names CFO Colette Kress as interim CEO — https://news.google.com/rss/articles/CBMisgFBVV95cUxPNFZQQ3JReVo2OExpeVFyckp0eG1IN29WS1JkR1d3UGJzUjBYRGNsS1M5X3BrQzA3QmktTWktLTQzampVdTdfcEhZQVNYSmJjZHlhTDQwMHM4Vk1BREVnaHRLajB6TVdfd0M1S21lb2VwX2lXVEZLc19TYXR5T1lkZGR2Q3ZKeTNfeV9adF9TeERIdGhQRnJja3Bnd1VFenlJbkJELVNuNThaaHNlc1JJaEpR?oc=5
-- Meteora Web: Jensen Huang Senate Hearing on Megaspeed and China Chips — https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNmFzdG5KclkwYm1uMUJPdG1EdDVKcVFLZ3U0T1ZjNTRDb1IwWDdwN2pwN1M5Q3hETkRvNmZUVXFwQjVqb2J3TWNQTGUtclQyRVpxNEVMQmlmTTk4bkNkeEVubUkyZndOV0twdjNabVgzeGVLVHpRcnJlNnBuOWliUzgzMlRjRERKQWNEOVhPOWlseFYzLUgtYl9JWjRmZm55ZHoyTWZlY00?oc=5
+- BBC: Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales — https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSEVxSkVvYUVGMFJueXg2MXQxUnVMRFVqbHJDM3dUWkFWa056ckxzUENFUXlYRlMyWG0xaEZqblNUNU5Kc01UdFh3VGR3VWdDSVRTelNiZHpGc3M?oc=5
 
-Distinct publisher identifiers: 4
+Distinct publisher identifiers: 1
 Note: Distinct publisher identifiers found; independence and factual accuracy are not verified.
 
-**Original article:** https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/
+**Research warnings**
+- Few matching coverage results found. Search for additional reporting and primary sources.
+
+**Original article:** https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss
 
 ---
 
-### 7. OpenAI’s annualized revenue reportedly hovers at $50B
+### 5. Zoox co-founder’s newest project is a shape-shifting delivery robot
 
-- **Score:** 44/100
+- **Score:** 46/100
 - **Priority:** Low
 - **Category:** Business Stories
 - **Original source:** TechCrunch
-- **Publication date:** 2026-12-05T00:14:47.000Z
-- **Matching coverage publishers:** 0
-- **Suggested format:** Company story / Documentary
-- **Target audience:** Business and technology audience
-
-**Score breakdown**
-- Relevance: 15/25
-- Interest: 6/20
-- Technical depth: 2/15
-- Storytelling potential: 4/15
-- Freshness: 13/15
-- Specificity: 4/10
-
-**Why it matters:** Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.
-
-**Suggested video angle:** Tell the company's story: its rise, strategy, rivals, decisions, and challenges.
-
-**Coverage search**
-- No matching coverage results available.
-
-**Original article:** https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
-
----
-
-### 8. Anthropic investor warns of 'human extinction' threat from AI
-
-- **Score:** 44/100
-- **Priority:** Low
-- **Category:** Business Stories
-- **Original source:** BBC Technology
-- **Publication date:** 2026-12-05T09:14:54.000Z
-- **Matching coverage publishers:** 0
+- **Publication date:** 2026-12-12T00:11:21.000Z
+- **Matching coverage publishers:** 1
 - **Suggested format:** Company story / Documentary
 - **Target audience:** Business and technology audience
 
@@ -276,41 +172,143 @@ Note: Distinct publisher identifiers found; independence and factual accuracy ar
 - Relevance: 15/25
 - Interest: 4/20
 - Technical depth: 4/15
-- Storytelling potential: 4/15
+- Storytelling potential: 6/15
 - Freshness: 13/15
 - Specificity: 4/10
 
-**Why it matters:** Billionaire Skype co-founder and Anthropic investor Jaan Tallinn told the BBC that governments are not braced for the true impact of AI and they must take steps to regulate it.
+**Why it matters:** Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.
 
 **Suggested video angle:** Tell the company's story: its rise, strategy, rivals, decisions, and challenges.
 
 **Coverage search**
-- No matching coverage results available.
+- TechCrunch: Zoox co-founder’s newest project is a shape-shifting delivery robot — https://news.google.com/rss/articles/CBMiowFBVV95cUxQTE1mWGdYcFlzeTJLUGlockd3dmwybXBRSXNZTHlLUkl1UGF2R1VBOGRNc0V1Wng5ajBIN1NuWmZqSi1pM2Ftbk9BQnItZmtLaTUta0RGZXQ4TmVTcWppYlNER24yUzkzby1QbDVfTWhKaS1NbF9ROUUzR1dYVEIxYW8zd1pIVGNDWlRhOFV3MGRqY1hKSmhxLTVfQjZhLVdjTWtv?oc=5
 
-**Original article:** https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss
+Distinct publisher identifiers: 1
+Note: Distinct publisher identifiers found; independence and factual accuracy are not verified.
+
+**Research warnings**
+- Few matching coverage results found. Search for additional reporting and primary sources.
+
+**Original article:** https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/
 
 ---
 
-### 9. US official: China tested a new kind of space weapon nobody else has
+### 6. Anthropic co-founder Tom Brown is giving kids a piece of the AI boom
 
-- **Score:** 43/100
+- **Score:** 46/100
 - **Priority:** Low
-- **Category:** Politics & Geopolitics
-- **Original source:** Ars Technica
-- **Publication date:** 2026-12-05T20:24:32.000Z
-- **Matching coverage publishers:** 0
+- **Category:** AI & Technology
+- **Original source:** TechCrunch
+- **Publication date:** 2026-12-11T18:35:40.000Z
+- **Matching coverage publishers:** 1
 - **Suggested format:** Explainer / Analysis
 - **Target audience:** General technology audience
 
 **Score breakdown**
 - Relevance: 15/25
+- Interest: 4/20
+- Technical depth: 4/15
+- Storytelling potential: 4/15
+- Freshness: 12/15
+- Specificity: 7/10
+
+**Why it matters:** Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.
+
+**Suggested video angle:** Explain how the technology works, its capabilities, limitations, and future impact.
+
+**Coverage search**
+- TechCrunch: Anthropic co-founder Tom Brown is giving kids a piece of the AI boom — https://news.google.com/rss/articles/CBMipgFBVV95cUxPc0pDWGN2NjVTejN6ZkdXbnlWRnNKUXBkRm9HV1JlSEFqMHBfOU9ONE5pX1pSUk1QZEc4X2RxdU4xTDB0VWRsUHZ6dEJHS1RCdnJpZHZadjZiYnV0amw1Snl0ZXBrdUxHQWowcU1YQ0gwY0xvYWVCNm92R1N0T1F1dWdGSkU0eGQ4SnJJakVvV1NWMDUzT3BpdldfLWRJVzI5eURNX1BB?oc=5
+
+Distinct publisher identifiers: 1
+Note: Distinct publisher identifiers found; independence and factual accuracy are not verified.
+
+**Research warnings**
+- Few matching coverage results found. Search for additional reporting and primary sources.
+
+**Original article:** https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/
+
+---
+
+### 7. The Download: An AI doomsday forecast and the end of gas stations
+
+- **Score:** 45/100
+- **Priority:** Low
+- **Category:** AI & Technology
+- **Original source:** MIT Technology Review
+- **Publication date:** 2026-12-10T13:10:00.000Z
+- **Matching coverage publishers:** 0
+- **Suggested format:** Explainer / Analysis
+- **Target audience:** General technology audience
+
+**Score breakdown**
+- Relevance: 10/25
+- Interest: 6/20
+- Technical depth: 6/15
+- Storytelling potential: 2/15
+- Freshness: 11/15
+- Specificity: 10/10
+
+**Why it matters:** This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,…
+
+**Suggested video angle:** Explain how the technology works, its capabilities, limitations, and future impact.
+
+**Coverage search**
+- No matching coverage results available.
+
+**Original article:** https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/
+
+---
+
+### 8. Jensen Huang was unsure if he had security clearance. How is that possible?
+
+- **Score:** 40/100
+- **Priority:** Low
+- **Category:** Business Stories
+- **Original source:** BBC Technology
+- **Publication date:** 2026-12-11T21:49:15.000Z
+- **Matching coverage publishers:** 0
+- **Suggested format:** Company story / Documentary
+- **Target audience:** Business and technology audience
+
+**Score breakdown**
+- Relevance: 15/25
+- Interest: 4/20
+- Technical depth: 2/15
+- Storytelling potential: 2/15
+- Freshness: 13/15
+- Specificity: 4/10
+
+**Why it matters:** The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.
+
+**Suggested video angle:** Tell the company's story: its rise, strategy, rivals, decisions, and challenges.
+
+**Coverage search**
+- No matching coverage results available.
+
+**Original article:** https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss
+
+---
+
+### 9. For sale: Custom space program, ready to launch
+
+- **Score:** 38/100
+- **Priority:** Low
+- **Category:** Politics & Geopolitics
+- **Original source:** Ars Technica
+- **Publication date:** 2026-12-12T12:11:14.000Z
+- **Matching coverage publishers:** 0
+- **Suggested format:** Explainer / Analysis
+- **Target audience:** General technology audience
+
+**Score breakdown**
+- Relevance: 10/25
 - Interest: 6/20
 - Technical depth: 2/15
 - Storytelling potential: 2/15
 - Freshness: 14/15
 - Specificity: 4/10
 
-**Why it matters:** "China appears to have done something the United States has not done."
+**Why it matters:** Countries no longer need a national space program. What does that mean for geopolitics?
 
 **Suggested video angle:** Explain the strategic interests, competing sides, and technological consequences.
 
@@ -320,32 +318,32 @@ Note: Distinct publisher identifiers found; independence and factual accuracy ar
 **Research warnings**
 - The available summary is short. Read the original article.
 
-**Original article:** https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/
+**Original article:** https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/
 
 ---
 
-### 10. Chrome will stop trusting popular HTTPS certificates in March
+### 10. Noise complaints soar as delivery drones reach more US cities, FAA data shows
 
-- **Score:** 40/100
+- **Score:** 37/100
 - **Priority:** Low
-- **Category:** AI & Technology
+- **Category:** Military Technology
 - **Original source:** Ars Technica
-- **Publication date:** 2026-12-04T20:09:20.000Z
+- **Publication date:** 2026-12-11T19:25:36.000Z
 - **Matching coverage publishers:** 0
-- **Suggested format:** Explainer / Analysis
-- **Target audience:** General technology audience
+- **Suggested format:** Engineering analysis / Documentary
+- **Target audience:** Technology and defense enthusiasts
 
 **Score breakdown**
-- Relevance: 15/25
+- Relevance: 10/25
 - Interest: 4/20
-- Technical depth: 2/15
+- Technical depth: 4/15
 - Storytelling potential: 2/15
 - Freshness: 13/15
 - Specificity: 4/10
 
-**Why it matters:** Google is suddenly hitting the gas on post-quantum HTTPS.
+**Why it matters:** See where delivery drone noise is becoming a problem and how you can track it.
 
-**Suggested video angle:** Explain how the technology works, its capabilities, limitations, and future impact.
+**Suggested video angle:** Explore the engineering, history, capabilities, limitations, and strategic role.
 
 **Coverage search**
 - No matching coverage results available.
@@ -353,412 +351,412 @@ Note: Distinct publisher identifiers found; independence and factual accuracy ar
 **Research warnings**
 - The available summary is short. Read the original article.
 
-**Original article:** https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/
+**Original article:** https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/
 
 ---
 
 
 ## ALL ANALYZED STORIES
 
-1. **How to train your robot, with Odyssey CEO Oliver Cameron**
+1. **The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan**
 
-- Score: 61/100
-- Category: Business Stories
-- Source: The Verge
-- Matching coverage publishers: 1
-- Link: https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
-
-2. **Chamberlain is giving itself a permanent license to your data and may use it to train AI**
-
-- Score: 59/100
-- Category: AI & Technology
-- Source: The Verge
-- Matching coverage publishers: 1
-- Link: https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
-
-3. **The Download: Nvidia’s chip smuggling admission and the noise hurting animals**
-
-- Score: 52/100
+- Score: 50/100
 - Category: AI & Technology
 - Source: MIT Technology Review
 - Matching coverage publishers: 0
-- Link: https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/
+- Link: https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/
 
-4. **Jensen Huang says AI chips were smuggled into China in bruising Senate hearing**
+2. **Ledger tells Taproot users to move funds**
+
+- Score: 48/100
+- Category: Business Stories
+- Source: The Verge
+- Matching coverage publishers: 2
+- Link: https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds
+
+3. **Boys Noize on his tech obsessions and investing in yourself**
+
+- Score: 48/100
+- Category: Business Stories
+- Source: The Verge
+- Matching coverage publishers: 1
+- Link: https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire
+
+4. **Why the SpaceX-Tesla merger fell apart**
+
+- Score: 48/100
+- Category: Business Stories
+- Source: The Verge
+- Matching coverage publishers: 2
+- Link: https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart
+
+5. **Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales**
 
 - Score: 48/100
 - Category: Politics & Geopolitics
 - Source: BBC Technology
-- Matching coverage publishers: 2
-- Link: https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss
-
-5. **Here’s how AI is hijacking the drug industry from the inside**
-
-- Score: 48/100
-- Category: AI & Technology
-- Source: MIT Technology Review
 - Matching coverage publishers: 1
-- Link: https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/
+- Link: https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss
 
-6. **Hallmark’s PlayStation ornament is a great console replica for just $20**
+6. **Zoox co-founder’s newest project is a shape-shifting delivery robot**
+
+- Score: 46/100
+- Category: Business Stories
+- Source: TechCrunch
+- Matching coverage publishers: 1
+- Link: https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/
+
+7. **Anthropic co-founder Tom Brown is giving kids a piece of the AI boom**
+
+- Score: 46/100
+- Category: AI & Technology
+- Source: TechCrunch
+- Matching coverage publishers: 1
+- Link: https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/
+
+8. **Teenage Engineering’s KO-Amp is almost a knockout**
 
 - Score: 46/100
 - Category: Business Stories
 - Source: The Verge
 - Matching coverage publishers: 1
-- Link: https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale
+- Link: https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review
 
-7. **Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate**
-
-- Score: 45/100
-- Category: Business Stories
-- Source: TechCrunch
-- Matching coverage publishers: 4
-- Link: https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/
-
-8. **Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google**
-
-- Score: 45/100
-- Category: Business Stories
-- Source: The Verge
-- Matching coverage publishers: 2
-- Link: https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview
-
-9. **Solitaire is having a moment**
+9. **Google’s SynthID Detector is checking for C2PA metadata now**
 
 - Score: 45/100
 - Category: Business Stories
 - Source: The Verge
 - Matching coverage publishers: 0
-- Link: https://www.theverge.com/entertainment/1050453/solitaire-games-2026
+- Link: https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
 
-10. **OpenAI’s annualized revenue reportedly hovers at $50B**
+10. **The Download: An AI doomsday forecast and the end of gas stations**
 
-- Score: 44/100
-- Category: Business Stories
-- Source: TechCrunch
-- Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
-
-11. **TSMC adds $100B to Arizona factory because everyone is thirsty for chips**
-
-- Score: 44/100
-- Category: AI & Technology
-- Source: TechCrunch
-- Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
-
-12. **OpenAI and Anthropic found ‘weaknesses’ in internet cryptography**
-
-- Score: 44/100
-- Category: AI & Technology
-- Source: The Verge
-- Matching coverage publishers: 0
-- Link: https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
-
-13. **Anthropic investor warns of 'human extinction' threat from AI**
-
-- Score: 44/100
-- Category: Business Stories
-- Source: BBC Technology
-- Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss
-
-14. **US official: China tested a new kind of space weapon nobody else has**
-
-- Score: 43/100
-- Category: Politics & Geopolitics
-- Source: Ars Technica
-- Matching coverage publishers: 0
-- Link: https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/
-
-15. **A great new app for saving almost anything**
-
-- Score: 43/100
-- Category: General Technology
-- Source: The Verge
-- Matching coverage publishers: 0
-- Link: https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer
-
-16. **OpenAI and Anthropic say their discovery prompted US encryption warning**
-
-- Score: 43/100
-- Category: AI & Technology
-- Source: BBC Technology
-- Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss
-
-17. **Keep AI under human control or risk extinction, Anthropic investor warns**
-
-- Score: 43/100
-- Category: AI & Technology
-- Source: BBC Technology
-- Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss
-
-18. **The Download: Air-breathing satellites and AI’s drug industry takeover**
-
-- Score: 43/100
+- Score: 45/100
 - Category: AI & Technology
 - Source: MIT Technology Review
 - Matching coverage publishers: 0
-- Link: https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/
+- Link: https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/
 
-19. **Jensen Huang’s testimony has made Nvidia’s mess a lot bigger**
+11. **OpenAI’s new water and power numbers are missing the big picture**
+
+- Score: 44/100
+- Category: AI & Technology
+- Source: The Verge
+- Matching coverage publishers: 0
+- Link: https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
+
+12. **Ex-special forces founders raise $24.5M to bring military tactics to disasters**
+
+- Score: 42/100
+- Category: Business Stories
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/
+
+13. **Why dim software factories are the way forward**
 
 - Score: 42/100
 - Category: AI & Technology
+- Source: MIT Technology Review
+- Matching coverage publishers: 0
+- Link: https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/
+
+14. **Roundtables: What’s Working, What’s Changing, What’s Next in 2027**
+
+- Score: 42/100
+- Category: AI & Technology
+- Source: MIT Technology Review
+- Matching coverage publishers: 0
+- Link: https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/
+
+15. **Google may have paused its work with data labeling startup Mercor**
+
+- Score: 41/100
+- Category: Business Stories
 - Source: TechCrunch
 - Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/
+- Link: https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
 
-20. **Fortnite launches its ‘next era’ with a new way to play**
+16. **OpenAI reportedly sees major revenue slowdown**
+
+- Score: 41/100
+- Category: AI & Technology
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+
+17. **Time to get back into Fortnite**
 
 - Score: 41/100
 - Category: General Technology
 - Source: The Verge
 - Matching coverage publishers: 0
-- Link: https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person
+- Link: https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer
 
-21. **Air-breathing engines are in a race for the lowest Earth orbits**
-
-- Score: 41/100
-- Category: AI & Technology
-- Source: MIT Technology Review
-- Matching coverage publishers: 0
-- Link: https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/
-
-22. **Roundtables: What’s Working, What’s Changing, What’s Next in 2027**
+18. **AI is infiltrating IVF. We don’t know if it’s actually helping.**
 
 - Score: 41/100
 - Category: AI & Technology
 - Source: MIT Technology Review
 - Matching coverage publishers: 0
-- Link: https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/
+- Link: https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/
 
-23. **Chrome will stop trusting popular HTTPS certificates in March**
+19. **Jensen Huang was unsure if he had security clearance. How is that possible?**
+
+- Score: 40/100
+- Category: Business Stories
+- Source: BBC Technology
+- Matching coverage publishers: 0
+- Link: https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss
+
+20. **The Download: AI maps the world, and reverse game theory**
 
 - Score: 40/100
 - Category: AI & Technology
-- Source: Ars Technica
+- Source: MIT Technology Review
 - Matching coverage publishers: 0
-- Link: https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/
+- Link: https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/
 
-24. **Building for two complementary modes of AI work**
+21. **Researchers derailed AI cyberattacks with video games**
 
-- Score: 40/100
+- Score: 39/100
 - Category: General Technology
-- Source: MIT Technology Review
+- Source: The Verge
 - Matching coverage publishers: 0
-- Link: https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/
+- Link: https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
 
-25. **The Download: A renewables power couple and encryption alarm bells**
+22. **AI fan films have none of their low-budget predecessors’ human charm**
 
-- Score: 40/100
-- Category: AI & Technology
-- Source: MIT Technology Review
+- Score: 39/100
+- Category: General Technology
+- Source: The Verge
 - Matching coverage publishers: 0
-- Link: https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/
+- Link: https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman
 
-26. **Jensen Huang does not recall**
+23. **Acorn Computers co-founder Chris Curry dies aged 80**
 
 - Score: 39/100
 - Category: Business Stories
-- Source: TechCrunch
+- Source: BBC Technology
 - Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/
+- Link: https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss
 
-27. **8 more iPhone Duo apps that put its foldable screen to good use**
-
-- Score: 39/100
-- Category: Business Stories
-- Source: TechCrunch
-- Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/
-
-28. **In new SEC filing, Nvidia faults its own bosses as Huang probe continues**
-
-- Score: 39/100
-- Category: Business Stories
-- Source: TechCrunch
-- Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/
-
-29. **Building the next cognitive network**
+24. **A landmark report forecast AI doom by 2030. We checked if it’s on track**
 
 - Score: 39/100
 - Category: AI & Technology
 - Source: MIT Technology Review
 - Matching coverage publishers: 0
-- Link: https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/
+- Link: https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/
 
-30. **A former textile factory in Lithuania aims to become Europe’s largest tech campus**
+25. **Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers**
+
+- Score: 38/100
+- Category: AI & Technology
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+
+26. **The best apps for tracking your reading and discovering new books**
 
 - Score: 38/100
 - Category: Business Stories
 - Source: TechCrunch
 - Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/
+- Link: https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/
 
-31. **T. Rowe Price raises $880M for late-stage startups**
+27. **SpaceX is building a 64-foot wall around its data center. Will it stop complaints?**
 
 - Score: 38/100
 - Category: AI & Technology
 - Source: TechCrunch
 - Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/
+- Link: https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/
 
-32. **Robo-soldier startup imploding after co-founder firing, missed payrolls**
+28. **For sale: Custom space program, ready to launch**
 
-- Score: 37/100
+- Score: 38/100
+- Category: Politics & Geopolitics
+- Source: Ars Technica
+- Matching coverage publishers: 0
+- Link: https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/
+
+29. **Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.**
+
+- Score: 38/100
 - Category: Business Stories
 - Source: Ars Technica
 - Matching coverage publishers: 0
-- Link: https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/
+- Link: https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/
 
-33. **Yo, one of the most pointless apps ever, is back**
+30. **Who is Time Person of The Year Dario Amodei?**
+
+- Score: 38/100
+- Category: AI & Technology
+- Source: BBC Technology
+- Matching coverage publishers: 0
+- Link: https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss
+
+31. **SpaceX-inspired heat pump startup raises $320M to cool data centers**
+
+- Score: 37/100
+- Category: Business Stories
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/
+
+32. **Noise complaints soar as delivery drones reach more US cities, FAA data shows**
+
+- Score: 37/100
+- Category: Military Technology
+- Source: Ars Technica
+- Matching coverage publishers: 0
+- Link: https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/
+
+33. **Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC**
+
+- Score: 37/100
+- Category: Politics & Geopolitics
+- Source: Ars Technica
+- Matching coverage publishers: 0
+- Link: https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/
+
+34. **I tested a bunch of Switch 2 screen protectors, and these are the best**
 
 - Score: 37/100
 - Category: General Technology
 - Source: The Verge
 - Matching coverage publishers: 0
-- Link: https://www.theverge.com/tech/1050940/yo-social-app-back
+- Link: https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte
 
-34. **Meet the face behind a viral AI chatbot**
-
-- Score: 37/100
-- Category: General Technology
-- Source: BBC Technology
-- Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss
-
-35. **Nvidia shares tumble and US markets slide on ongoing AI concerns**
+35. **Four not-quite-breakthroughs that will shape 2027**
 
 - Score: 37/100
-- Category: Business Stories
-- Source: BBC Technology
-- Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss
-
-36. **OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’**
-
-- Score: 36/100
-- Category: AI & Technology
-- Source: TechCrunch
-- Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
-
-37. **Pebble’s $75 ring puts AI agents at your fingertips**
-
-- Score: 36/100
-- Category: General Technology
-- Source: TechCrunch
-- Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/
-
-38. **No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)**
-
-- Score: 36/100
-- Category: Business Stories
-- Source: TechCrunch
-- Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/
-
-39. **Robot dogs and drones win DARPA's disaster triage challenge**
-
-- Score: 36/100
-- Category: AI & Technology
-- Source: Ars Technica
-- Matching coverage publishers: 0
-- Link: https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/
-
-40. **Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity**
-
-- Score: 36/100
-- Category: Business Stories
-- Source: Ars Technica
-- Matching coverage publishers: 0
-- Link: https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/
-
-41. **OpenAI is restricting its independent evaluators, Apollo Research exec says**
-
-- Score: 35/100
-- Category: AI & Technology
-- Source: TechCrunch
-- Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
-
-42. **India gives global startup investors a clearer tax playbook after Tiger Global setback**
-
-- Score: 35/100
-- Category: Business Stories
-- Source: TechCrunch
-- Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/
-
-43. **“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing**
-
-- Score: 35/100
-- Category: Business Stories
-- Source: Ars Technica
-- Matching coverage publishers: 0
-- Link: https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/
-
-44. **Amazon tightens safety rules after AI toys teach kids about knives and sex**
-
-- Score: 35/100
-- Category: Business Stories
-- Source: Ars Technica
-- Matching coverage publishers: 0
-- Link: https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/
-
-45. **Hits, misses and hidden gems - the games that made 2026**
-
-- Score: 35/100
-- Category: General Technology
-- Source: BBC Technology
-- Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss
-
-46. **The biggest revelations of Jensen Huang's week in Washington**
-
-- Score: 35/100
-- Category: Business Stories
-- Source: BBC Technology
-- Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss
-
-47. **Rethinking governance for AI at scale**
-
-- Score: 35/100
 - Category: General Technology
 - Source: MIT Technology Review
 - Matching coverage publishers: 0
-- Link: https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/
+- Link: https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/
 
-48. **Research roundup: 6 cool science stories we almost missed**
+36. **Nvidia’s stock gives back its Huang bump entirely**
+
+- Score: 36/100
+- Category: Business Stories
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/
+
+37. **StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4**
+
+- Score: 36/100
+- Category: Business Stories
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/
+
+38. **Done obsessing over Spotify Wrapped? Meet the copycats**
 
 - Score: 34/100
+- Category: General Technology
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/
+
+39. **Threads gets its own version of Instagram’s ‘Close Friends’**
+
+- Score: 34/100
+- Category: General Technology
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/
+
+40. **Ryanair and Jet2 hit by data breach on 575,000 passengers**
+
+- Score: 34/100
+- Category: General Technology
+- Source: BBC Technology
+- Matching coverage publishers: 0
+- Link: https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss
+
+41. **The EV transition is coming. What happens to gas stations?**
+
+- Score: 34/100
+- Category: General Technology
+- Source: MIT Technology Review
+- Matching coverage publishers: 0
+- Link: https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/
+
+42. **Can Rivian’s adventurous spirit survive the robotaxi era?**
+
+- Score: 33/100
+- Category: General Technology
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/
+
+43. **Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game**
+
+- Score: 33/100
+- Category: General Technology
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/
+
+44. **Astronaut, others' letters to Arthur C. Clarke need your help digitizing**
+
+- Score: 33/100
 - Category: General Technology
 - Source: Ars Technica
 - Matching coverage publishers: 0
-- Link: https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/
+- Link: https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/
 
-49. **An unprecedented El Niño is making a bad climate situation worse**
+45. **As medical bills crush Americans, healthcare CEOs take home $4.3B: Report**
 
-- Score: 34/100
+- Score: 33/100
 - Category: General Technology
 - Source: Ars Technica
 - Matching coverage publishers: 0
-- Link: https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/
+- Link: https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/
 
-50. **Brooklyn art space faces backlash after hosting Palantir holiday party**
+46. **Voyager 1 stopped communicating, so NASA tried turning it off and on again**
 
-- Score: 34/100
+- Score: 33/100
 - Category: General Technology
-- Source: The Verge
+- Source: Ars Technica
 - Matching coverage publishers: 0
-- Link: https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party
+- Link: https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/
+
+47. **Data of 1.7 million passengers stolen in Singapore Changi airport hack**
+
+- Score: 33/100
+- Category: General Technology
+- Source: BBC Technology
+- Matching coverage publishers: 0
+- Link: https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss
+
+48. **It shouldn’t be this easy to launch an online smear campaign**
+
+- Score: 32/100
+- Category: General Technology
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/
+
+49. **Discord is ditching Electron for a new Rust-based client**
+
+- Score: 32/100
+- Category: General Technology
+- Source: Ars Technica
+- Matching coverage publishers: 0
+- Link: https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/
+
+50. **Ars is looking to hire a senior AI reporter—apply if that's you!**
+
+- Score: 32/100
+- Category: General Technology
+- Source: Ars Technica
+- Matching coverage publishers: 0
+- Link: https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/
 
 
 ## NEXT RESEARCH STEPS
