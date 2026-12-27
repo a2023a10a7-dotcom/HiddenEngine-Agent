@@ -1,7 +1,7 @@
 # THE HIDDEN ENGINE
 ## Editorial Intelligence Report
 
-Date: 2026-12-20
+Date: 2026-12-27
 Articles analyzed: 50
 
 > Scores are automated editorial estimates, not facts or predictions of video performance.
@@ -18,177 +18,259 @@ Articles analyzed: 50
 
 ## TOP VIDEO OPPORTUNITIES
 
-### 1. The year AI got better, and the backlash got worse
+### 1. Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul
 
 - **Score:** 54/100
 - **Priority:** Low
-- **Category:** Business Stories
+- **Category:** AI & Technology
 - **Original source:** The Verge
-- **Publication date:** 2026-12-19T15:00:00.000Z
-- **Matching coverage publishers:** 0
-- **Suggested format:** Company story / Documentary
-- **Target audience:** Business and technology audience
+- **Publication date:** 2026-12-24T18:00:00.000Z
+- **Matching coverage publishers:** 2
+- **Suggested format:** Explainer / Analysis
+- **Target audience:** General technology audience
 
 **Score breakdown**
 - Relevance: 15/25
 - Interest: 8/20
-- Technical depth: 4/15
-- Storytelling potential: 4/15
-- Freshness: 13/15
+- Technical depth: 8/15
+- Storytelling potential: 2/15
+- Freshness: 11/15
 - Specificity: 10/10
 
-**Why it matters:** Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face of the industry to the star of a congressional hearing, and now a new Democratic Congress is pledging to hold the tech industry accountable. So Hayden and I looked back at all of it and made some predictions about what comes next. A quick heads up: on January 7, we’re taking over the Brooklyn Bowl in Las Vegas for a live Decoder at CES with Billboard’s Kristin Robinson, digging into the future of tech and entertainment. I’ll also be joined by Rick Osterloh, Google’s senior vice president of platforms and devices. There’s a lot of ground to cover, especially at CES, and I’m excited to sit down with him. Then stick around, because The Vergecast is taking the stage right after. It’s free, but 
+**Why it matters:** Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a "rebirth" for the poorly received hardware. OS3 - which it calls an "agentic operating system" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in our review, calling it "underpowered and undercooked." OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions. While the R1 launched as a mostly standalone AI gadget, Rabbit fou … Read the full story at The Verge.
 
-**Suggested video angle:** Tell the company's story: its rise, strategy, rivals, decisions, and challenges.
+**Suggested video angle:** Explain how the technology works, its capabilities, limitations, and future impact.
 
 **Coverage search**
-- No matching coverage results available.
+- The Verge: Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul — https://news.google.com/rss/articles/CBMingFBVV95cUxNRUxIWW1TWWFNSXFSd1FvR0pnLU14eG1DeHZOYlk3bHc0enZVRUI2dWlnbkZyM1pqeXVFMkJDVUIxZjR1VzRlM0llU1ppRzZOTEZYR2NQRi1rVkdnVjNlTTZrTWtTZ2UxMUJFZnVkLS0yMm94WWtueDk4YVFadmRQX3JKa3FwZkJ4YUdwMU1KVzVDSXZPdEFZN3pYT1NjQQ?oc=5
+- CediRates: Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul — https://news.google.com/rss/articles/CBMihAFBVV95cUxPbnZmN1BjSm5CM29aNF9tVW1sTHRDVU83WlhFWW5VdzZhSEM1ZWFab2ZVQnFubHBGOU43RGs5dGtmdVFka05NMno4eENHYUx6Njg1RGE1eFFPUVNDZmNvUVd5VHRPUzQtLVZ1dUlqMk80M1ZaZGFVa3E4el9UM0NfR2FQTDg?oc=5
 
-**Research warnings**
-- Few matching coverage results found. Search for additional reporting and primary sources.
+Distinct publisher identifiers: 2
+Note: Distinct publisher identifiers found; independence and factual accuracy are not verified.
 
-**Original article:** https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
+**Original article:** https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update
 
 ---
 
-### 2. OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics
+### 2. Volkswagen is the canary in China’s automotive coal mine
 
-- **Score:** 51/100
+- **Score:** 53/100
 - **Priority:** Low
 - **Category:** Business Stories
 - **Original source:** The Verge
-- **Publication date:** 2026-12-20T11:59:15.000Z
-- **Matching coverage publishers:** 2
+- **Publication date:** 2026-12-25T12:00:00.000Z
+- **Matching coverage publishers:** 1
 - **Suggested format:** Company story / Documentary
 - **Target audience:** Business and technology audience
 
 **Score breakdown**
 - Relevance: 15/25
-- Interest: 6/20
-- Technical depth: 4/15
+- Interest: 10/20
+- Technical depth: 2/15
 - Storytelling potential: 4/15
-- Freshness: 15/15
+- Freshness: 12/15
+- Specificity: 10/10
+
+**Why it matters:** A VW ID. Polo electric automobile and a VW ID. Cross electric automobile inside an Autostadt Delivery Tower at the Volkswagen AG headquarters in Wolfsburg, Germany, on Friday, November 27th. | Photo: Bloomberg via Getty Images Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and the $33.3 billion in penalties that came along with it, that's truly saying something. That regulatory debacle, stemming from the EPA's 2015 discovery that VW's diesel engines could detect regulatory emissions tests and run more cleanly to pass them, was surely expensive, but the fallout never broke VW's core business. This … Read the full story at The Verge.
+
+**Suggested video angle:** Tell the company's story: its rise, strategy, rivals, decisions, and challenges.
+
+**Coverage search**
+- The Verge: Volkswagen is the canary in China’s automotive coal mine — https://news.google.com/rss/articles/CBMimAFBVV95cUxOdUN3YVVjS1I0eXFJdm94YW4tUW95UllnQ0tGZFV4dHQ0S0xsM3p3LVJLWHlzbmxxdE5fckU0RGVZb2U1VWxvNjJydWQ2Q1RXOHk2bkNER1dmeUkwZjVka1lWS0oyS0tUYUx0QUNRTm1aNHBRV2FuWEVzbkxUYW9Tb1VaTkEyalZKUlJYak14SkhBYzN4cUl6Wg?oc=5
+
+Distinct publisher identifiers: 1
+Note: Distinct publisher identifiers found; independence and factual accuracy are not verified.
+
+**Research warnings**
+- Few matching coverage results found. Search for additional reporting and primary sources.
+
+**Original article:** https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning
+
+---
+
+### 3. AI is giving people an extreme case of future shock
+
+- **Score:** 46/100
+- **Priority:** Low
+- **Category:** AI & Technology
+- **Original source:** MIT Technology Review
+- **Publication date:** 2026-12-24T10:00:00.000Z
+- **Matching coverage publishers:** 1
+- **Suggested format:** Explainer / Analysis
+- **Target audience:** General technology audience
+
+**Score breakdown**
+- Relevance: 10/25
+- Interest: 6/20
+- Technical depth: 6/15
+- Storytelling potential: 4/15
+- Freshness: 10/15
+- Specificity: 10/10
+
+**Why it matters:** Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…
+
+**Suggested video angle:** Explain how the technology works, its capabilities, limitations, and future impact.
+
+**Coverage search**
+- MIT Technology Review: AI is giving people an extreme case of future shock — https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1RCZTlZU1RQS0UzUU9PZXJ3MFU2WEl1dm93TzRyRjBMT19TYVZOODNJaV94UlFNM1RuY21NN3ExRTBRcVJTOTN4NW1xRXhXTnB0UFRLV3AxS0J2RVlJcXVKUzBUY2tfNExlOHBYVWctMk5wTnU2Z1QtSFV1Y1ktdXNzYWVTcExlcE8tMzRaY2FRaWZwaHJNaU8yY9IBoAFBVV95cUxQYjhxWUY5XzNxWjgwOHo2bWZRaG0zZjF0QlRuc0I5SFEzTWNwU3BtVkJYVm9sem81QkpzU2x3a2xmRlJtWTg3dUFrenVmY2FlQy14RjMyRW9JY0VkTDV6eWFhTlpRR3I1UTh3QWJsOHd1eDBFVzNfY1pOUXUxR2ZKUFgzQUxrZUFwOXlHUHp5RGVJaTlEcTI1MWtLMXg4Qmlp?oc=5
+
+Distinct publisher identifiers: 1
+Note: Distinct publisher identifiers found; independence and factual accuracy are not verified.
+
+**Research warnings**
+- Few matching coverage results found. Search for additional reporting and primary sources.
+
+**Original article:** https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
+
+---
+
+### 4. The Download: Science’s existential AI crisis and the right to know
+
+- **Score:** 46/100
+- **Priority:** Low
+- **Category:** AI & Technology
+- **Original source:** MIT Technology Review
+- **Publication date:** 2026-12-23T13:10:00.000Z
+- **Matching coverage publishers:** 1
+- **Suggested format:** Explainer / Analysis
+- **Target audience:** General technology audience
+
+**Score breakdown**
+- Relevance: 10/25
+- Interest: 8/20
+- Technical depth: 8/15
+- Storytelling potential: 4/15
+- Freshness: 9/15
 - Specificity: 7/10
 
-**Why it matters:** OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post, OpenAI scientist Dan Roberts said the company had made a "millennial update" to its online repository of mathematics results, claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s … Read the full story at The Verge.
-
-**Suggested video angle:** Tell the company's story: its rise, strategy, rivals, decisions, and challenges.
-
-**Coverage search**
-- The Verge: OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics — https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmw2azVnU3VLV0xLbURjaE9VUUJTZDEwN1UwaHNFNktENW5NazBGb3k2VXJ1bWtONlJXdktpc1dFeXF0S3VURE1GYVljdzB3Q0l6XzN6VWtCQk9MTUlNN1ZyMFRaLTdsQ2pfbzBSeUZKcldTNGp3a0RwaEk4UFN6X3E0ZEFfYjREdU00Zjk1ZV9rS2pHT3ppTEVlVlViY1RORjU3ZnhJLXhneXhjbWZwVmEzeXQ3RU44TXc?oc=5
-- CediRates: OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics — https://news.google.com/rss/articles/CBMitgFBVV95cUxPeUhfTVlyRDVsbmF1eHljRW5GbjdPNi1KVmtVUTB0Q0FVUFVES1pMc24zWmMxS1h5ckhXMkVySE9PbldxdUR5TF9CQmdaMWlPaVJvdWpDQjhqa2sxQnJ0UWRqUE5lSnBUNGRjYnNrMUQzVXRJMFJkMjVqVUVvOHZQanVBWUdEVXBsRVJjQ25EMm9ZbFFfTWZycVFSck1NMHdVeWoxUEpiTUpaNjNYNklLMFJ2aEQzUQ?oc=5
-
-Distinct publisher identifiers: 2
-Note: Distinct publisher identifiers found; independence and factual accuracy are not verified.
-
-**Original article:** https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
-
----
-
-### 3. The Download: AI’s year in 10 charts and China’s grip on rare earths
-
-- **Score:** 51/100
-- **Priority:** Low
-- **Category:** AI & Technology
-- **Original source:** MIT Technology Review
-- **Publication date:** 2026-12-17T13:10:00.000Z
-- **Matching coverage publishers:** 0
-- **Suggested format:** Explainer / Analysis
-- **Target audience:** General technology audience
-
-**Score breakdown**
-- Relevance: 15/25
-- Interest: 8/20
-- Technical depth: 6/15
-- Storytelling potential: 2/15
-- Freshness: 10/15
-- Specificity: 10/10
-
-**Why it matters:** This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some…
+**Why it matters:** This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…
 
 **Suggested video angle:** Explain how the technology works, its capabilities, limitations, and future impact.
 
 **Coverage search**
-- No matching coverage results available.
+- MIT Technology Review: The Download: Science’s existential AI crisis and the right to know — https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ3J5R1Fwd0JUcXgtaEVHeTRJbGJpZWpCeTVHMVhaUWwxMkc4d3BFVENjYUZJSG1WTmV2ckNIOW5NQkZQOW84ZjJqeU1UUXk5SVlQOF9Qbl9EeUJvZ0hzRUhQWWFuU3dnaEtXNjg4aFRyMTNLbG9GTEJSUGpEX2h6cG1hbnJ2RlZFSDhKNE52NGZvYzJIdFQzVGFaR0pJYklSdmtpNDhDWTVMYnVS0gGyAUFVX3lxTE9uSEtXN3FBUnB3cVprOUN1dWp3OFM4TzdyMWhtVHFkOENXSFRwMHNEQ1lsamZ1OFpELWdIdkx4U29sUUwyRmxSRWZkd0JyN2RsU3JHaEl0Z0I0SzFieWtkcXctWmxGR0tGZlhmN3ZwTEtqWnNXVnNDNGFvZGtrVXBvRlhobTZUWFA2SmZ4clZmTFh6M2tMVzNNdEJWRU80bW04MDF2NEl6LTFrS2Rka2xzOEE?oc=5
+
+Distinct publisher identifiers: 1
+Note: Distinct publisher identifiers found; independence and factual accuracy are not verified.
 
 **Research warnings**
 - Few matching coverage results found. Search for additional reporting and primary sources.
 
-**Original article:** https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/
+**Original article:** https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/
 
 ---
 
-### 4. These 10 charts show what changed in AI in 2026
+### 5. Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare
 
-- **Score:** 51/100
+- **Score:** 45/100
+- **Priority:** Low
+- **Category:** Business Stories
+- **Original source:** BBC Technology
+- **Publication date:** 2026-12-24T12:52:12.000Z
+- **Matching coverage publishers:** 7
+- **Suggested format:** Company story / Documentary
+- **Target audience:** Business and technology audience
+
+**Score breakdown**
+- Relevance: 15/25
+- Interest: 4/20
+- Technical depth: 6/15
+- Storytelling potential: 6/15
+- Freshness: 10/15
+- Specificity: 4/10
+
+**Why it matters:** In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
+
+**Suggested video angle:** Tell the company's story: its rise, strategy, rivals, decisions, and challenges.
+
+**Coverage search**
+- WESH: SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use — https://news.google.com/rss/articles/CBMikgFBVV95cUxPcE4xZEY1ZldyNmdPSmdobzZjV0FjaFEtUkkzWG1LQ3Rmdks3VHFZMm55bVYybFU2RWdpV2JKSW9Nc1dLVUszc25CRzhzS3gzRThxQWpvcW92RGk4RDB6d01yMWxYS1EwUldYbXB5ekdZVjVhVnE4MkFvSmNObFg4LTB4WG9QV3JhVnZ0azNuMTZkZw?oc=5
+- Engadget: SpaceX Says It Throttled Ukraine's Starlink Connection Due To Unauthorized Drone Use — https://news.google.com/rss/articles/CBMiowFBVV95cUxOWjVYdzBDeUNsdmJxVmRDRDZMbndtME5vT2NyWjVFS0tqVVhuTnRxSkRTWWlIZVRFSHJ5emJIMUFXMlRHRi1PSFB3eDBJaWdRNmZ3bEljbU5NSXVVZGRWYUtYMHBhSlc0Y1FoZFFRZ3VxS3hKMlYtRDB4SG1GYWtLRHVKbGIwMi12OElOQ3pyQ1hPVllTSXFxTFVOdGRMSlk5QnFr?oc=5
+- The Independent: SpaceX admits it slowed Starlink in Ukraine over ‘unauthorized drone use’ — https://news.google.com/rss/articles/CBMimAFBVV95cUxPbEwyYW55SnZtcm9ZeWRZN1VKbGNsTzdrVklSN1FOenZUbTRKalR4WnNpRkdhZ1cwcXZ0aHJhakhfRXRjMzAtR0t3QjN3bVZPcGNkR29qNWIyajh2ZGdzN1lpdVBrUWNYQ3NFYlgyYl9VSW5pMmlITnhkVVEwYXJmamlOZS1mY1ZLT2d0TEFLNGItYVA2U1lKdw?oc=5
+- BBC: Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare — https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5VVBhT21nN2paU2lsNHQ5QV9MN3UxVENLaGhzbERObUs2R3JGR21RaHlCbktTMG1VenBRbUZ0ZHlPZjlJZ19MT2NCOWpaTWV1UzNyUVpsZVNKTzg?oc=5
+- WINK News: Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare — https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdUVBdlIzNF9IdWRIUWRPaDhOa0pHVDFBcGotX3RmQXlFdjU0SW1GZ3Vrb2dwU09rRVptRG9vTXVHOE9aallKMHVhOEdSeFE1bERNekdmaVh5d1JzSjZabDBMRXA5eTFIQkpnNndDSVhaQ1JoNVpST0NoVWNLUWRtWlh1cHNkemNIeTd6MVVjWndCS0RhbDlGYmU3bkhyaTIyMUNndHJ1ZXFFeTl1ZmlSaTNjV1hDYWVaWWhYZkJYRFpGOXRWQlJVeHZEM1hsa3BqbmQ3WVhiLVdvc2M2TGt4TkxkMk9MekpOeW52LXk2NA?oc=5
+- WINN FM: Musk’s SpaceX says it restricted satellite speeds in Ukraine over drone warfare — https://news.google.com/rss/articles/CBMirAFBVV95cUxNREdCT3liOVBrN3RhQ09Cd1duSVdsbDAwaDhZMWxUNG1PNUZuTmQwV1ZtRVltNXVrQU1STjZiTDZfbDY2VUZYNzRaWUVCejhzbUppdV9XdVQ0VTctR3J4TlhqZFFFbW1EMTM3aWN2Q2JRc1dXRGNqckNFZlVGQjlaWkhacnB4b0J2bjRkVHowZEJkRmVFSWRUQmc3dlI5V2IzQmxIQmxrNGg0QUpw?oc=5
+
+Distinct publisher identifiers: 7
+Note: Distinct publisher identifiers found; independence and factual accuracy are not verified.
+
+**Original article:** https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss
+
+---
+
+### 6. Inside Anthropic, AI agents run the show and humans try to catch up
+
+- **Score:** 44/100
 - **Priority:** Low
 - **Category:** AI & Technology
-- **Original source:** MIT Technology Review
-- **Publication date:** 2026-12-17T09:40:09.000Z
-- **Matching coverage publishers:** 2
+- **Original source:** TechCrunch
+- **Publication date:** 2026-12-23T18:51:10.000Z
+- **Matching coverage publishers:** 1
 - **Suggested format:** Explainer / Analysis
 - **Target audience:** General technology audience
 
 **Score breakdown**
 - Relevance: 15/25
 - Interest: 8/20
-- Technical depth: 6/15
-- Storytelling potential: 2/15
-- Freshness: 10/15
-- Specificity: 10/10
+- Technical depth: 4/15
+- Storytelling potential: 4/15
+- Freshness: 9/15
+- Specificity: 4/10
 
-**Why it matters:** It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…
+**Why it matters:** Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.
 
 **Suggested video angle:** Explain how the technology works, its capabilities, limitations, and future impact.
 
 **Coverage search**
-- MIT Technology Review: These 10 charts show what changed in AI in 2026 — https://news.google.com/rss/articles/CBMidkFVX3lxTE85dzMwSGRqd1BQUWZXQVRicm5RT0M5YXlsNG8wc0RXN1BVV3BuQ0pyRXpFTEdaNUExYUMtejVvZkdkZWREQkkyS1JjdTd5bHdGOXNqeEg4clJFSXZmcGZtSW9WaWNwRXJYV1R3NFRyRjNBbW5QWHfSAXtBVV95cUxObkZ3LXh6QlNoOVRubWdtSDV4UE1jNXYwN08yUWxseXg3TF9oV254LTlIZFNidm9na0xaT3lrTmpJRUFIWHhXRDRxZjFhcEgxSDVNandHc3JaSXk3TXJsakNyV3NqTm5OX2FGd3BIaUo4NzUyaFJNUzk5Slk?oc=5
-- London School of Business and Research (LSBR): These 10 charts show what changed in AI in 2026 — https://news.google.com/rss/articles/CBMifEFVX3lxTE5vQ0xoZnJGNF9aTGhxRVEzZV9pNVRPb2ZmRUF3YXZSVXM1X3VKWFUtZDJwVVNVeVBpemlRcEJJWGVqQVREOWJVZU54VGFRdkhWQjlVS1JPSFNESm5jQ1ZRZmtHaVFtTHdKc0JYdmZFc1F2ZThHbG9kaFF4dlA?oc=5
+- TechCrunch: Inside Anthropic, AI agents run the show and humans try to catch up — https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDl5TmdOSFNHSFN5QVVOaVk2Zlk5c2tOMk9pZ1NUSXd0cEg2RmxObm1xUm1QWmI1eUdnWnFzdUZZemJDNE5Ib1duSXFlZzBfTHJ2T0xkblZhYm9xb3A0Y1VYZU5rUko5M1NvbHVFUjBCRWxzZk9CU1ltU0FleVJLRlFONm4zZ05GSC1jaTQ0YTh3SFd0NGpBY0E1SnJ1VktTRllN?oc=5
 
-Distinct publisher identifiers: 2
+Distinct publisher identifiers: 1
 Note: Distinct publisher identifiers found; independence and factual accuracy are not verified.
 
-**Original article:** https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/
+**Research warnings**
+- Few matching coverage results found. Search for additional reporting and primary sources.
+
+**Original article:** https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
 
 ---
 
-### 5. Anthropic wants to pace AI development. Wall Street is betting on acceleration.
+### 7. The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield
 
 - **Score:** 43/100
 - **Priority:** Low
-- **Category:** AI & Technology
+- **Category:** Business Stories
 - **Original source:** TechCrunch
-- **Publication date:** 2026-12-18T20:48:26.000Z
+- **Publication date:** 2026-12-26T16:00:00.000Z
 - **Matching coverage publishers:** 0
-- **Suggested format:** Explainer / Analysis
-- **Target audience:** General technology audience
+- **Suggested format:** Company story / Documentary
+- **Target audience:** Business and technology audience
 
 **Score breakdown**
 - Relevance: 15/25
 - Interest: 4/20
-- Technical depth: 4/15
-- Storytelling potential: 4/15
-- Freshness: 12/15
-- Specificity: 4/10
+- Technical depth: 2/15
+- Storytelling potential: 2/15
+- Freshness: 13/15
+- Specificity: 7/10
 
-**Why it matters:** Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.
+**Why it matters:** Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.
 
-**Suggested video angle:** Explain how the technology works, its capabilities, limitations, and future impact.
+**Suggested video angle:** Tell the company's story: its rise, strategy, rivals, decisions, and challenges.
 
 **Coverage search**
 - No matching coverage results available.
 
-**Original article:** https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+**Original article:** https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/
 
 ---
 
-### 6. Cybersecurity leaders are not alright
+### 8. Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”
 
-- **Score:** 42/100
+- **Score:** 41/100
 - **Priority:** Low
-- **Category:** AI & Technology
-- **Original source:** TechCrunch
-- **Publication date:** 2026-12-19T02:45:00.000Z
+- **Category:** Politics & Geopolitics
+- **Original source:** Ars Technica
+- **Publication date:** 2026-12-23T17:22:03.000Z
 - **Matching coverage publishers:** 0
 - **Suggested format:** Explainer / Analysis
 - **Target audience:** General technology audience
@@ -198,27 +280,60 @@ Note: Distinct publisher identifiers found; independence and factual accuracy ar
 - Interest: 4/20
 - Technical depth: 4/15
 - Storytelling potential: 2/15
-- Freshness: 13/15
-- Specificity: 4/10
+- Freshness: 9/15
+- Specificity: 7/10
 
-**Why it matters:** A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.
+**Why it matters:** Feared China crackdown on rare earths could slow chip production globally.
 
-**Suggested video angle:** Explain how the technology works, its capabilities, limitations, and future impact.
+**Suggested video angle:** Explain the strategic interests, competing sides, and technological consequences.
 
 **Coverage search**
 - No matching coverage results available.
 
-**Original article:** https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/
+**Research warnings**
+- The available summary is short. Read the original article.
+
+**Original article:** https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/
 
 ---
 
-### 7. Drone swarm talks like dolphins to hide military comms while hunting subs
+### 9. China warns of global economic chaos over US chip law
 
-- **Score:** 36/100
+- **Score:** 41/100
+- **Priority:** Low
+- **Category:** Politics & Geopolitics
+- **Original source:** BBC Technology
+- **Publication date:** 2026-12-25T14:01:20.000Z
+- **Matching coverage publishers:** 0
+- **Suggested format:** Explainer / Analysis
+- **Target audience:** General technology audience
+
+**Score breakdown**
+- Relevance: 15/25
+- Interest: 4/20
+- Technical depth: 4/15
+- Storytelling potential: 2/15
+- Freshness: 12/15
+- Specificity: 4/10
+
+**Why it matters:** Trump has acknowledged that the legislation would "likely cause a large-scale trade war, and worse".
+
+**Suggested video angle:** Explain the strategic interests, competing sides, and technological consequences.
+
+**Coverage search**
+- No matching coverage results available.
+
+**Original article:** https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss
+
+---
+
+### 10. Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine
+
+- **Score:** 33/100
 - **Priority:** Low
 - **Category:** Military Technology
 - **Original source:** Ars Technica
-- **Publication date:** 2026-12-18T17:59:32.000Z
+- **Publication date:** 2026-12-23T21:00:50.000Z
 - **Matching coverage publishers:** 0
 - **Suggested format:** Engineering analysis / Documentary
 - **Target audience:** Technology and defense enthusiasts
@@ -228,10 +343,10 @@ Note: Distinct publisher identifiers found; independence and factual accuracy ar
 - Interest: 4/20
 - Technical depth: 4/15
 - Storytelling potential: 2/15
-- Freshness: 12/15
+- Freshness: 9/15
 - Specificity: 4/10
 
-**Why it matters:** Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.
+**Why it matters:** SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.
 
 **Suggested video angle:** Explore the engineering, history, capabilities, limitations, and strategic role.
 
@@ -241,508 +356,412 @@ Note: Distinct publisher identifiers found; independence and factual accuracy ar
 **Research warnings**
 - The available summary is short. Read the original article.
 
-**Original article:** https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/
-
----
-
-### 8. What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.
-
-- **Score:** 35/100
-- **Priority:** Low
-- **Category:** General Technology
-- **Original source:** Ars Technica
-- **Publication date:** 2026-12-20T12:05:36.000Z
-- **Matching coverage publishers:** 0
-- **Suggested format:** Explainer / Analysis
-- **Target audience:** General technology audience
-
-**Score breakdown**
-- Relevance: 5/25
-- Interest: 4/20
-- Technical depth: 2/15
-- Storytelling potential: 2/15
-- Freshness: 15/15
-- Specificity: 7/10
-
-**Why it matters:** Average global surface air temperature for an entire month was more than 2° Celsius.
-
-**Suggested video angle:** Explain the idea, why it matters, and how it could affect the future.
-
-**Coverage search**
-- No matching coverage results available.
-
-**Research warnings**
-- The available summary is short. Read the original article.
-
-**Original article:** https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/
-
----
-
-### 9. 007 will return - James Bond game sequel revealed to be in the works
-
-- **Score:** 34/100
-- **Priority:** Low
-- **Category:** General Technology
-- **Original source:** BBC Technology
-- **Publication date:** 2026-12-18T18:08:57.000Z
-- **Matching coverage publishers:** 0
-- **Suggested format:** Explainer / Analysis
-- **Target audience:** General technology audience
-
-**Score breakdown**
-- Relevance: 5/25
-- Interest: 6/20
-- Technical depth: 2/15
-- Storytelling potential: 2/15
-- Freshness: 12/15
-- Specificity: 7/10
-
-**Why it matters:** The studio's boss Hakan Abrak said the game will be a continuation of First Light in "many ways".
-
-**Suggested video angle:** Explain the idea, why it matters, and how it could affect the future.
-
-**Coverage search**
-- No matching coverage results available.
-
-**Research warnings**
-- The available summary is short. Read the original article.
-
-**Original article:** https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss
-
----
-
-### 10. Meta loses legal challenge against Ofcom's Online Safety Act fines
-
-- **Score:** 34/100
-- **Priority:** Low
-- **Category:** Business Stories
-- **Original source:** BBC Technology
-- **Publication date:** 2026-12-18T15:20:54.000Z
-- **Matching coverage publishers:** 0
-- **Suggested format:** Company story / Documentary
-- **Target audience:** Business and technology audience
-
-**Score breakdown**
-- Relevance: 10/25
-- Interest: 4/20
-- Technical depth: 2/15
-- Storytelling potential: 2/15
-- Freshness: 12/15
-- Specificity: 4/10
-
-**Why it matters:** Meta claims the regulator's ability to fine companies based on global revenue is "disproportionate".
-
-**Suggested video angle:** Tell the company's story: its rise, strategy, rivals, decisions, and challenges.
-
-**Coverage search**
-- No matching coverage results available.
-
-**Original article:** https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss
+**Original article:** https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/
 
 ---
 
 
 ## ALL ANALYZED STORIES
 
-1. **The year AI got better, and the backlash got worse**
+1. **Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul**
 
 - Score: 54/100
-- Category: Business Stories
-- Source: The Verge
-- Matching coverage publishers: 0
-- Link: https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
-
-2. **OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics**
-
-- Score: 51/100
-- Category: Business Stories
+- Category: AI & Technology
 - Source: The Verge
 - Matching coverage publishers: 2
-- Link: https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
+- Link: https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update
 
-3. **The Download: AI’s year in 10 charts and China’s grip on rare earths**
+2. **Volkswagen is the canary in China’s automotive coal mine**
 
-- Score: 51/100
-- Category: AI & Technology
-- Source: MIT Technology Review
-- Matching coverage publishers: 0
-- Link: https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/
-
-4. **These 10 charts show what changed in AI in 2026**
-
-- Score: 51/100
-- Category: AI & Technology
-- Source: MIT Technology Review
-- Matching coverage publishers: 2
-- Link: https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/
-
-5. **Why is the world so worried about China’s control of rare earths?**
-
-- Score: 49/100
-- Category: AI & Technology
-- Source: MIT Technology Review
-- Matching coverage publishers: 1
-- Link: https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/
-
-6. **It sure looks like LG tried to cheat on TV benchmarks earlier this year**
-
-- Score: 47/100
-- Category: AI & Technology
+- Score: 53/100
+- Category: Business Stories
 - Source: The Verge
 - Matching coverage publishers: 1
-- Link: https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware
+- Link: https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning
 
-7. **The shocking methane math of the data center boom**
+3. **How China’s EVs became an existential threat to the US**
+
+- Score: 48/100
+- Category: Business Stories
+- Source: The Verge
+- Matching coverage publishers: 1
+- Link: https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit
+
+4. **AI is giving people an extreme case of future shock**
 
 - Score: 46/100
 - Category: AI & Technology
 - Source: MIT Technology Review
 - Matching coverage publishers: 1
-- Link: https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/
+- Link: https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
 
-8. **Modernizing enterprise infrastructure for AI**
+5. **The Download: Science’s existential AI crisis and the right to know**
+
+- Score: 46/100
+- Category: AI & Technology
+- Source: MIT Technology Review
+- Matching coverage publishers: 1
+- Link: https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/
+
+6. **One company says Congress just gave it a green light for deep-sea mining**
 
 - Score: 45/100
 - Category: Business Stories
-- Source: MIT Technology Review
+- Source: The Verge
 - Matching coverage publishers: 1
-- Link: https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/
+- Link: https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit
 
-9. **These are our favorite on-sale gifts you can still grab ahead of Christmas**
+7. **Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare**
+
+- Score: 45/100
+- Category: Business Stories
+- Source: BBC Technology
+- Matching coverage publishers: 7
+- Link: https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss
+
+8. **Inside Anthropic, AI agents run the show and humans try to catch up**
+
+- Score: 44/100
+- Category: AI & Technology
+- Source: TechCrunch
+- Matching coverage publishers: 1
+- Link: https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
+
+9. **Jensen Huang and the dark side of the founder myth**
 
 - Score: 44/100
 - Category: Business Stories
 - Source: The Verge
 - Matching coverage publishers: 0
-- Link: https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026
+- Link: https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth
 
-10. **Of course AI can’t make GTA VI**
-
-- Score: 44/100
-- Category: AI & Technology
-- Source: The Verge
-- Matching coverage publishers: 0
-- Link: https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games
-
-11. **Anthropic wants to pace AI development. Wall Street is betting on acceleration.**
+10. **The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield**
 
 - Score: 43/100
-- Category: AI & Technology
+- Category: Business Stories
 - Source: TechCrunch
 - Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+- Link: https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/
 
-12. **Sonos’ original Ace headphones are a great buy at $120 off**
+11. **Europe finally builds world-class EVs — but will Americans pay the price?**
 
 - Score: 43/100
 - Category: Business Stories
 - Source: The Verge
 - Matching coverage publishers: 0
-- Link: https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale
+- Link: https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs
 
-13. **Cybersecurity leaders are not alright**
+12. **AI in science: 5 existential questions, answered**
+
+- Score: 43/100
+- Category: AI & Technology
+- Source: MIT Technology Review
+- Matching coverage publishers: 0
+- Link: https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/
+
+13. **China vows measures against US laws to restrict AI chip exports**
 
 - Score: 42/100
 - Category: AI & Technology
-- Source: TechCrunch
+- Source: BBC Technology
 - Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/
+- Link: https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss
 
-14. **a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse**
-
-- Score: 42/100
-- Category: AI & Technology
-- Source: TechCrunch
-- Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/
-
-15. **Our favorite Installer things of 2026**
-
-- Score: 42/100
-- Category: General Technology
-- Source: The Verge
-- Matching coverage publishers: 0
-- Link: https://www.theverge.com/tech/1059462/best-things-installer-2026
-
-16. **Anthropic wants to solve biology. It needs scientists’ help.**
+14. **Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”**
 
 - Score: 41/100
-- Category: AI & Technology
+- Category: Politics & Geopolitics
 - Source: Ars Technica
 - Matching coverage publishers: 0
-- Link: https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
+- Link: https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/
 
-17. **The Download: Changing Hollywood’s longevity narrative**
+15. **China warns of global economic chaos over US chip law**
+
+- Score: 41/100
+- Category: Politics & Geopolitics
+- Source: BBC Technology
+- Matching coverage publishers: 0
+- Link: https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss
+
+16. **The Download: The year’s worst tech and biology’s AI reckoning**
 
 - Score: 41/100
 - Category: AI & Technology
 - Source: MIT Technology Review
 - Matching coverage publishers: 0
-- Link: https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/
+- Link: https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/
 
-18. **The US is supercharging car dependency**
+17. **The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield**
+
+- Score: 40/100
+- Category: Business Stories
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/
+
+18. **The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield**
+
+- Score: 40/100
+- Category: Business Stories
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/
+
+19. **North Korean crypto hacks are reportedly powered by AI and social engineering**
 
 - Score: 40/100
 - Category: General Technology
-- Source: The Verge
+- Source: TechCrunch
 - Matching coverage publishers: 0
-- Link: https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit
+- Link: https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/
 
-19. **Linux app support fixes one of the Googlebooks’ biggest problems**
+20. **In defense of OpenAI’s anti-capitalist poet AI agents**
 
 - Score: 40/100
-- Category: General Technology
+- Category: AI & Technology
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
+
+21. **Aqara’s feature-rich smart thermostat is 25 percent off for today only**
+
+- Score: 40/100
+- Category: Business Stories
 - Source: The Verge
 - Matching coverage publishers: 0
-- Link: https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
+- Link: https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale
 
-20. **Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing**
+22. **Why new US chip controls will be all but impossible to enforce**
 
 - Score: 40/100
 - Category: AI & Technology
 - Source: BBC Technology
 - Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss
+- Link: https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss
 
-21. **The Download: The internet’s bot takeover and introducing AI @ Work**
+23. **2026 was the year AI pace-quitting became a thing**
 
-- Score: 40/100
-- Category: AI & Technology
-- Source: MIT Technology Review
+- Score: 39/100
+- Category: Politics & Geopolitics
+- Source: TechCrunch
 - Matching coverage publishers: 0
-- Link: https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/
+- Link: https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
 
-22. **Bots have taken over the internet. The data confirms it**
-
-- Score: 40/100
-- Category: Business Stories
-- Source: MIT Technology Review
-- Matching coverage publishers: 0
-- Link: https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/
-
-23. **AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’**
+24. **MIT Technology Review’s most popular stories of 2026**
 
 - Score: 39/100
 - Category: AI & Technology
-- Source: TechCrunch
+- Source: MIT Technology Review
 - Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/
+- Link: https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/
 
-24. **Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?**
-
-- Score: 38/100
-- Category: AI & Technology
-- Source: TechCrunch
-- Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
-
-25. **Mercor acknowledges customers paused projects after security incident**
+25. **The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield**
 
 - Score: 38/100
 - Category: Business Stories
 - Source: TechCrunch
 - Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/
+- Link: https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/
 
-26. **EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension**
+26. **The latest Yoto Mini is my kid’s favorite (and only) gadget**
 
-- Score: 36/100
-- Category: Business Stories
-- Source: TechCrunch
-- Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
-
-27. **State Department takes systems offline amid cybersecurity investigation**
-
-- Score: 36/100
-- Category: AI & Technology
-- Source: Ars Technica
-- Matching coverage publishers: 0
-- Link: https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/
-
-28. **Drone swarm talks like dolphins to hide military comms while hunting subs**
-
-- Score: 36/100
-- Category: Military Technology
-- Source: Ars Technica
-- Matching coverage publishers: 0
-- Link: https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/
-
-29. **OpenAI reportedly delays smart speaker as it mulls potential business use**
-
-- Score: 36/100
-- Category: AI & Technology
-- Source: Ars Technica
-- Matching coverage publishers: 0
-- Link: https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/
-
-30. **The Verge’s 2026 holiday gift guide for kids**
-
-- Score: 36/100
+- Score: 38/100
 - Category: General Technology
 - Source: The Verge
 - Matching coverage publishers: 0
-- Link: https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026
+- Link: https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on
 
-31. **FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’**
+27. **See the data behind our investigation of deaths at the border**
 
-- Score: 35/100
+- Score: 38/100
+- Category: AI & Technology
+- Source: MIT Technology Review
+- Matching coverage publishers: 0
+- Link: https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/
+
+28. **Study finds AI chatbots abandon safe medical advice when users push back**
+
+- Score: 37/100
 - Category: General Technology
 - Source: TechCrunch
 - Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/
+- Link: https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/
 
-32. **VW spinoff Scout Motors will build an off-road Audi for the US market**
+29. **Tesla delivers its first Cybercab to a private customer**
 
-- Score: 35/100
+- Score: 37/100
 - Category: Business Stories
 - Source: TechCrunch
 - Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/
+- Link: https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
 
-33. **What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.**
+30. **Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’**
+
+- Score: 35/100
+- Category: Politics & Geopolitics
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+
+31. **I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good**
 
 - Score: 35/100
 - Category: General Technology
-- Source: Ars Technica
+- Source: The Verge
 - Matching coverage publishers: 0
-- Link: https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/
+- Link: https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni
 
-34. **Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?**
-
-- Score: 35/100
-- Category: General Technology
-- Source: Ars Technica
-- Matching coverage publishers: 0
-- Link: https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/
-
-35. **Anthropic unveils hundreds of potential biological AI discoveries**
+32. **Anthropic's internal AI agents could cheat safety controls, report says**
 
 - Score: 35/100
 - Category: AI & Technology
 - Source: BBC Technology
 - Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss
+- Link: https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss
 
-36. **Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban**
-
-- Score: 34/100
-- Category: General Technology
-- Source: TechCrunch
-- Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/
-
-37. **The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free**
+33. **A look back at the European unicorns of 2026**
 
 - Score: 34/100
 - Category: General Technology
 - Source: TechCrunch
 - Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/
+- Link: https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/
 
-38. **OpenAI adds live video chat to ChatGPT**
+34. **Popular to-do app Things now works with ChatGPT and Claude**
 
 - Score: 34/100
 - Category: AI & Technology
 - Source: TechCrunch
 - Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
+- Link: https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
 
-39. **Mom sues Google, says Gemini urged teen daughter to run away**
+35. **OpenAI shuts down AI model after it created virtual world for 'wedding'**
 
 - Score: 34/100
-- Category: Business Stories
+- Category: AI & Technology
+- Source: BBC Technology
+- Matching coverage publishers: 0
+- Link: https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss
+
+36. **This astrophysicist’s techniques could reveal the very first stars**
+
+- Score: 34/100
+- Category: General Technology
+- Source: MIT Technology Review
+- Matching coverage publishers: 0
+- Link: https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/
+
+37. **Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine**
+
+- Score: 33/100
+- Category: Military Technology
 - Source: Ars Technica
 - Matching coverage publishers: 0
-- Link: https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/
+- Link: https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/
 
-40. **007 will return - James Bond game sequel revealed to be in the works**
-
-- Score: 34/100
-- Category: General Technology
-- Source: BBC Technology
-- Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss
-
-41. **Meta loses legal challenge against Ofcom's Online Safety Act fines**
-
-- Score: 34/100
-- Category: Business Stories
-- Source: BBC Technology
-- Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss
-
-42. **Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks**
-
-- Score: 34/100
-- Category: Business Stories
-- Source: BBC Technology
-- Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss
-
-43. **India’s deep tech ambitions collide with its VCs’ risk appetite**
+38. **US AI regulations, from principles to (a lack of) actions**
 
 - Score: 33/100
-- Category: General Technology
-- Source: TechCrunch
-- Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/
-
-44. **Tesla Cybercab crash in Texas comes amid robotaxi expansion**
-
-- Score: 33/100
-- Category: Business Stories
-- Source: TechCrunch
-- Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/
-
-45. **Here's the roadmap for Starship's first flight from Florida's Space Coast**
-
-- Score: 33/100
-- Category: General Technology
+- Category: Politics & Geopolitics
 - Source: Ars Technica
 - Matching coverage publishers: 0
-- Link: https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/
+- Link: https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/
 
-46. **I asked an AI bot to make my phone calls. Here's what happened**
-
-- Score: 33/100
-- Category: General Technology
-- Source: BBC Technology
-- Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss
-
-47. **His stunning exam results sparked suspicions of AI cheating - then he was found dead**
+39. **We found the crypto wallets used to funnel hundreds of millions to Trump and his sons**
 
 - Score: 33/100
-- Category: General Technology
-- Source: BBC Technology
+- Category: AI & Technology
+- Source: Ars Technica
 - Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss
+- Link: https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/
 
-48. **Crypto thefts soar past $9bn to new high, researchers say**
-
-- Score: 33/100
-- Category: General Technology
-- Source: BBC Technology
-- Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss
-
-49. **Amazon versus Walmart – the race for faster delivery**
-
-- Score: 33/100
-- Category: Business Stories
-- Source: BBC Technology
-- Matching coverage publishers: 0
-- Link: https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss
-
-50. **TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt**
+40. **Meta employees knew AI answers might ‘drive traffic away from publishers’**
 
 - Score: 32/100
 - Category: General Technology
+- Source: The Verge
+- Matching coverage publishers: 0
+- Link: https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes
+
+41. **Microsoft boss calls out 'ever-increasing tax' created by new AI models**
+
+- Score: 32/100
+- Category: Business Stories
+- Source: BBC Technology
+- Matching coverage publishers: 0
+- Link: https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss
+
+42. **Tiny trackers are unlocking the lives of insects**
+
+- Score: 32/100
+- Category: General Technology
+- Source: MIT Technology Review
+- Matching coverage publishers: 0
+- Link: https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/
+
+43. **Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.**
+
+- Score: 32/100
+- Category: General Technology
+- Source: MIT Technology Review
+- Matching coverage publishers: 0
+- Link: https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/
+
+44. **It’s a tough time for influencers**
+
+- Score: 31/100
+- Category: General Technology
 - Source: TechCrunch
 - Matching coverage publishers: 0
-- Link: https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/
+- Link: https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/
+
+45. **Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off**
+
+- Score: 31/100
+- Category: General Technology
+- Source: TechCrunch
+- Matching coverage publishers: 0
+- Link: https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+
+46. **Roku's home screen is recommending Fox apps following acquisition**
+
+- Score: 31/100
+- Category: Business Stories
+- Source: Ars Technica
+- Matching coverage publishers: 0
+- Link: https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/
+
+47. **German voice actors who fear being dubbed out of existence by AI**
+
+- Score: 31/100
+- Category: General Technology
+- Source: BBC Technology
+- Matching coverage publishers: 0
+- Link: https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss
+
+48. **Celebrate nature's wild and wacky creatures with Animal Oddballs**
+
+- Score: 30/100
+- Category: General Technology
+- Source: Ars Technica
+- Matching coverage publishers: 0
+- Link: https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/
+
+49. **The best tech of 2026 wasn't the stuff companies wanted me to buy**
+
+- Score: 30/100
+- Category: General Technology
+- Source: Ars Technica
+- Matching coverage publishers: 0
+- Link: https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/
+
+50. **We made some big predictions for 2026 in spaceflight. How did we do?**
+
+- Score: 30/100
+- Category: General Technology
+- Source: Ars Technica
+- Matching coverage publishers: 0
+- Link: https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/
 
 
 ## NEXT RESEARCH STEPS
