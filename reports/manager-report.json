@@ -1,42 +1,41 @@
 {
   "meta": {
-    "generatedAt": "2026-12-20T15:43:52.807Z",
+    "generatedAt": "2026-12-27T16:45:35.543Z",
     "total": 50,
     "selected": 0,
-    "sourceDate": "2026-12-20T15:29:37.999Z"
+    "sourceDate": "2026-12-27T16:45:15.637Z"
   },
   "selected": [],
   "backlog": [
     {
-      "title": "The year AI got better, and the backlash got worse",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
       "source": "The Verge",
-      "date": "2026-12-19T15:00:00.000Z",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "channelFit": 51,
-      "originalAutomatedScore": 54,
+      "date": "2026-12-24T15:30:00.000Z",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "channelFit": 43,
+      "originalAutomatedScore": 40,
       "angle": "Investigate the hidden business model: where the money comes from, cost structure, competitive advantage, and strategic trade-offs.",
       "evidenceStatus": "Primary source still needed",
       "coverageDomains": [],
       "coverageCount": 0,
       "warnings": [
-        "Few matching coverage results found. Search for additional reporting and primary sources.",
         "Fewer than two distinct matching coverage domains; corroboration is not established.",
         "No primary-source link identified in the automated coverage leads."
       ],
       "decision": "BACKLOG",
       "scoreSignals": {
-        "economics": 0,
-        "strategy": 3,
+        "economics": 1,
+        "strategy": 2,
         "infrastructure": 1,
-        "technology": 2
+        "technology": 0
       }
     },
     {
-      "title": "Modernizing enterprise infrastructure for AI",
-      "source": "MIT Technology Review",
-      "date": "2026-12-16T13:30:00.000Z",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "channelFit": 45,
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "source": "The Verge",
+      "date": "2026-12-26T13:00:00.000Z",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "channelFit": 40,
       "originalAutomatedScore": 45,
       "angle": "Investigate the hidden business model: where the money comes from, cost structure, competitive advantage, and strategic trade-offs.",
       "evidenceStatus": "Primary source still needed",
@@ -53,78 +52,7 @@
       "scoreSignals": {
         "economics": 0,
         "strategy": 2,
-        "infrastructure": 2,
-        "technology": 1
-      }
-    },
-    {
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "source": "The Verge",
-      "date": "2026-12-20T11:59:15.000Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "channelFit": 42,
-      "originalAutomatedScore": 51,
-      "angle": "Investigate the hidden business model: where the money comes from, cost structure, competitive advantage, and strategic trade-offs.",
-      "evidenceStatus": "Primary source still needed",
-      "coverageDomains": [
-        "news.google.com"
-      ],
-      "coverageCount": 1,
-      "warnings": [
-        "Fewer than two distinct matching coverage domains; corroboration is not established.",
-        "No primary-source link identified in the automated coverage leads."
-      ],
-      "decision": "BACKLOG",
-      "scoreSignals": {
-        "economics": 0,
-        "strategy": 3,
-        "infrastructure": 0,
-        "technology": 1
-      }
-    },
-    {
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "source": "TechCrunch",
-      "date": "2026-12-17T20:58:38.000Z",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "channelFit": 40,
-      "originalAutomatedScore": 38,
-      "angle": "Investigate the hidden business model: where the money comes from, cost structure, competitive advantage, and strategic trade-offs.",
-      "evidenceStatus": "Primary source still needed",
-      "coverageDomains": [],
-      "coverageCount": 0,
-      "warnings": [
-        "Fewer than two distinct matching coverage domains; corroboration is not established.",
-        "No primary-source link identified in the automated coverage leads."
-      ],
-      "decision": "BACKLOG",
-      "scoreSignals": {
-        "economics": 0,
-        "strategy": 3,
-        "infrastructure": 0,
-        "technology": 1
-      }
-    },
-    {
-      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-      "source": "BBC Technology",
-      "date": "2026-12-18T15:20:54.000Z",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "channelFit": 40,
-      "originalAutomatedScore": 34,
-      "angle": "Investigate the hidden business model: where the money comes from, cost structure, competitive advantage, and strategic trade-offs.",
-      "evidenceStatus": "Primary source still needed",
-      "coverageDomains": [],
-      "coverageCount": 0,
-      "warnings": [
-        "Fewer than two distinct matching coverage domains; corroboration is not established.",
-        "No primary-source link identified in the automated coverage leads."
-      ],
-      "decision": "BACKLOG",
-      "scoreSignals": {
-        "economics": 1,
-        "strategy": 2,
-        "infrastructure": 0,
+        "infrastructure": 1,
         "technology": 1
       }
     }
